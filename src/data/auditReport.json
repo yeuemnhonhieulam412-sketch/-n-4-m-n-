@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-27",
+  "totalItems": 946,
+  "totalLessons": 40,
+  "subjects": {
+    "tec201": {
+      "total": 180,
+      "mcq": 180,
+      "single": 149,
+      "multiple": 31,
+      "short": 0,
+      "missingAnswers": [],
+      "incompleteOptions": [],
+      "byStatus": {
+        "PROBABLE": 180
+      },
+      "lessons": 20,
+      "anomalies": [
+        "Tài liệu gốc nhảy từ Bài 13 sang Bài 16 (thiếu Bài 14–15).",
+        "Thứ tự Chương II trong nguồn: Bài 10 → 11 → 12 → 13 → 16 → 8 → 9.",
+        "Đã tách sạch phương án C/D bị dính dòng trên PDF gốc ở Câu 95 (tec201-q095)."
+      ]
+    },
+    "eng201": {
+      "total": 400,
+      "mcq": 340,
+      "single": 340,
+      "multiple": 0,
+      "short": 60,
+      "missingAnswers": [],
+      "incompleteOptions": [],
+      "byStatus": {
+        "PROBABLE": 382,
+        "REVIEW": 18
+      },
+      "lessons": 10,
+      "cleanedFooterLeaks": 28,
+      "flaggedMismatchedExplanations": 9,
+      "anomalies": [
+        "Không có Unit 3 trong đề cương gốc.",
+        "8 câu diễn đạt chưa chặt được nêu ở trang 67 (U1 Q17, U4 Q1/Q7/Q8/Q31, U5 Q17, Test 3 Q10, Test 4 Q28, Test 5 Q16).",
+        "Nhiều giải thích tự động bị lệch mẫu so với câu hỏi gốc — đã gắn cờ REVIEW."
+      ]
+    },
+    "his201": {
+      "total": 126,
+      "mcq": 116,
+      "single": 116,
+      "multiple": 0,
+      "short": 10,
+      "missingAnswers": [],
+      "incompleteOptions": [],
+      "byStatus": {
+        "PROBABLE": 121,
+        "REVIEW": 5
+      },
+      "lessons": 4,
+      "duplicatesDetected": [
+        "HIS201 Phần IV: Câu 32 (lần 2) (his201-p4-q32-2)"
+      ],
+      "cleanedOcr": 1,
+      "anomalies": [
+        "Phần IV có 2 câu cùng ghi 'Câu 32' (đã tách thành his201-p4-q32-1 và his201-p4-q32-2).",
+        "Phần IV Câu 8 phương án B có rác OCR 'Bài .' (đã làm sạch)."
+      ]
+    },
+    "inf201": {
+      "total": 240,
+      "mcq": 240,
+      "single": 240,
+      "multiple": 0,
+      "short": 0,
+      "missingAnswers": [],
+      "incompleteOptions": [],
+      "byStatus": {
+        "PROBABLE": 234,
+        "INCORRECT": 5,
+        "VERIFIED": 1
+      },
+      "lessons": 6,
+      "cleanedOcr": 35,
+      "incorrectSourceKeys": [
+        "Q80 (nguồn A → đúng D)",
+        "Q105 (nguồn A → đúng C)",
+        "Q109 (nguồn A → đúng B)",
+        "Q221 (nguồn A → đúng B)",
+        "Q222 (nguồn D → đúng C)"
+      ],
+      "anomalies": [
+        "Câu 240 có nguồn kiểm chứng chính thức Google Support (VERIFIED).",
+        "Nhiều lời giải dùng đoạn tóm tắt chung của bài.",
+        "Đã sửa rác OCR 'hư_mục' thành 'thư mục'."
+      ]
+    }
+  }
+}

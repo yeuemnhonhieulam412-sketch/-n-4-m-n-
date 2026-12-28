@@ -1,0 +1,6 @@
+{
+  "name": "APPON – Study Hub",
+  "description": "Ứng dụng ôn thi thông minh cho 4 học phần TEC201, ENG201, HIS201, INF201 với 946 câu hỏi đã đối soát, chế độ học theo bài, ngân hàng câu sai, ghi nhớ flashcard, thi thử bấm giờ, đồng bộ Firebase và trang quản trị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

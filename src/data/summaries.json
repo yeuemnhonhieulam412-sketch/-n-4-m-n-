@@ -1,0 +1,419 @@
+[
+  {
+    "id": "sum-tec-01",
+    "courseId": "tec201",
+    "lessonId": "tec201-b01",
+    "title": "Bài 1 · Công nghệ và đời sống",
+    "bullets": [
+      "Khoa học = tìm hiểu, giải thích quy luật vận động của vật chất, tự nhiên, xã hội và tư duy.",
+      "Kĩ thuật = ứng dụng nguyên lí khoa học vào thiết kế, chế tạo, vận hành.",
+      "Công nghệ = quy trình, bí quyết biến đổi nguồn lực thành sản phẩm.",
+      "Phân loại công nghệ theo 3 căn cứ: lĩnh vực khoa học, lĩnh vực kĩ thuật, đối tượng áp dụng."
+    ],
+    "mnemonic": "Khoa học hiểu – Kĩ thuật làm – Công nghệ tạo sản phẩm."
+  },
+  {
+    "id": "sum-tec-02",
+    "courseId": "tec201",
+    "lessonId": "tec201-b02",
+    "title": "Bài 2 · Hệ thống kĩ thuật",
+    "bullets": [
+      "Hệ thống có 3 phần chính: ĐẦU VÀO → XỬ LÍ → ĐẦU RA.",
+      "Đầu vào/đầu ra có thể là vật liệu, năng lượng hoặc thông tin.",
+      "2 dạng hoạt động: mạch hở (không có phản hồi), mạch kín (có đường phản hồi)."
+    ],
+    "mnemonic": "3 khối; mạch kín có đường phản hồi."
+  },
+  {
+    "id": "sum-tec-03",
+    "courseId": "tec201",
+    "lessonId": "tec201-b03",
+    "title": "Bài 3 · Công nghệ phổ biến",
+    "bullets": [
+      "2 nhóm lớn, mỗi nhóm 5 công nghệ: Luyện kim–cơ khí và Điện–điện tử.",
+      "Luyện kim–cơ khí: luyện kim, đúc, cắt gọt, gia công áp lực, hàn.",
+      "Điện–điện tử: sản xuất điện năng, điện–quang, điện–cơ, điều khiển/tự động hóa, truyền thông không dây.",
+      "4 phương thức không dây thường nêu: Wi-Fi, Bluetooth, mạng di động, vệ tinh."
+    ],
+    "mnemonic": "2 nhóm × 5 công nghệ; truyền thông không dây nhớ 4 loại."
+  },
+  {
+    "id": "sum-tec-04",
+    "courseId": "tec201",
+    "lessonId": "tec201-b04",
+    "title": "Bài 4 · Một số công nghệ mới",
+    "bullets": [
+      "7 công nghệ mới: nano, CAD/CAM/CNC, in 3D, năng lượng tái tạo, AI, IoT, robot thông minh.",
+      "AI: mô phỏng trí tuệ người; IoT: thiết bị kết nối và trao đổi dữ liệu qua Internet.",
+      "In 3D: phân tách mô hình 3D thành lớp 2D rồi xếp chồng."
+    ],
+    "mnemonic": "Nhìn từ khóa: nano – CAD/CAM/CNC – 3D – năng lượng – AI – IoT – robot."
+  },
+  {
+    "id": "sum-tec-05",
+    "courseId": "tec201",
+    "lessonId": "tec201-b05",
+    "title": "Bài 5 · Đánh giá công nghệ",
+    "bullets": [
+      "4 tiêu chí đánh giá công nghệ: hiệu quả, độ tin cậy, kinh tế, môi trường.",
+      "3 mục đích chính: nhận biết ưu/nhược; chọn thiết bị phù hợp; chọn công nghệ cho dự án.",
+      "Sản phẩm công nghệ thường xét 6 tiêu chí: cấu tạo, độ bền, tính năng, thẩm mĩ, giá thành, tác động môi trường."
+    ],
+    "mnemonic": "Công nghệ 4 tiêu chí; sản phẩm 6 tiêu chí."
+  },
+  {
+    "id": "sum-tec-06",
+    "courseId": "tec201",
+    "lessonId": "tec201-b06",
+    "title": "Bài 6 · Cách mạng công nghiệp",
+    "bullets": [
+      "Lần 1 (cuối TK XVIII): động cơ hơi nước và cơ giới hóa (James Watt, Edmund Cartwright, Henry Cort).",
+      "Lần 2: điện và sản xuất hàng loạt.",
+      "Lần 3: công nghệ thông tin và tự động hóa.",
+      "Lần 4 (3 đặc trưng): công nghệ số, tính kết nối, trí tuệ nhân tạo (AI)."
+    ],
+    "mnemonic": "Hơi – Điện – Tin học – Số/AI."
+  },
+  {
+    "id": "sum-tec-07",
+    "courseId": "tec201",
+    "lessonId": "tec201-b07",
+    "title": "Bài 7 · Ngành nghề kĩ thuật, công nghệ",
+    "bullets": [
+      "5 nghề thiết kế thường gặp: kiến trúc sư xây dựng, kiến trúc cảnh quan, thiết kế nội thất, thiết kế sản phẩm, thiết kế thời trang."
+    ],
+    "mnemonic": "Xây dựng – Cảnh quan – Nội thất – Sản phẩm – Thời trang."
+  },
+  {
+    "id": "sum-tec-08",
+    "courseId": "tec201",
+    "lessonId": "tec201-b08",
+    "title": "Bài 8 · Bản vẽ kĩ thuật và tiêu chuẩn",
+    "bullets": [
+      "Bản vẽ truyền đạt hình dạng, kết cấu và yêu cầu kĩ thuật.",
+      "3 tỉ lệ: nguyên hình, thu nhỏ, phóng to.",
+      "Đơn vị chiều dài tiêu chuẩn trên bản vẽ cơ khí: mm; góc: độ, phút, giây.",
+      "Đường bao thấy: nét liền đậm; đường bao khuất: nét đứt; đường giới hạn: nét lượn sóng."
+    ],
+    "mnemonic": "Tỉ lệ 3 dạng; đơn vị chiều dài mm."
+  },
+  {
+    "id": "sum-tec-09",
+    "courseId": "tec201",
+    "lessonId": "tec201-b09",
+    "title": "Bài 9 · Hình chiếu vuông góc",
+    "bullets": [
+      "3 hình chiếu cơ bản: đứng (nhìn trước), bằng (nhìn trên), cạnh (nhìn trái).",
+      "Chiếu góc thứ nhất: trước → trên → trái; quay mặt phẳng hình chiếu bằng xuống dưới 90°.",
+      "Quy trình 4 bước: phân tích và chọn hướng → dựng khung bao → vẽ các bộ phận → hoàn thiện, ghi kích thước."
+    ],
+    "mnemonic": "3 hình chiếu; nhớ hướng trước–trên–trái."
+  },
+  {
+    "id": "sum-tec-10",
+    "courseId": "tec201",
+    "lessonId": "tec201-b10",
+    "title": "Bài 10 · Hình cắt và mặt cắt",
+    "bullets": [
+      "3 dạng hình cắt: toàn bộ, bán phần, cục bộ (giới hạn bằng nét lượn sóng).",
+      "Mặt cắt chập vẽ ngay trên hình chiếu; mặt cắt rời vẽ ngoài hình chiếu.",
+      "Quy trình 3 bước: đọc hình chiếu → xác định vị trí cắt → vẽ hình cắt/mặt cắt."
+    ],
+    "mnemonic": "Hình cắt 3 dạng; quy trình 3 bước."
+  },
+  {
+    "id": "sum-tec-11",
+    "courseId": "tec201",
+    "lessonId": "tec201-b11",
+    "title": "Bài 11 · Hình chiếu trục đo",
+    "bullets": [
+      "Thể hiện 3 trục tọa độ Ox, Oy, Oz; 3 góc xOy, yOz, zOx; 3 hệ số biến dạng p, q, r.",
+      "Trục đo xiên góc cân: p = r = 1; q = 0,5.",
+      "Quy trình 4 bước: gắn trục → vẽ hộp bao → vẽ các thành phần → hoàn thiện nét."
+    ],
+    "mnemonic": "3 trục Ox–Oy–Oz; xiên góc cân q = 0,5."
+  },
+  {
+    "id": "sum-tec-12",
+    "courseId": "tec201",
+    "lessonId": "tec201-b12",
+    "title": "Bài 12 · Hình chiếu phối cảnh",
+    "bullets": [
+      "Tạo bởi phép chiếu xuyên tâm lên mặt tranh.",
+      "3 dạng theo điểm tụ: 1, 2, 3 điểm tụ.",
+      "1 điểm tụ: mặt tranh song song một mặt vật thể; 2 điểm tụ: không song song mặt nào.",
+      "Cả phối cảnh 1 điểm tụ và 2 điểm tụ đều có quy trình 6 bước."
+    ],
+    "mnemonic": "1–2–3 điểm tụ; quy trình 1 và 2 điểm tụ: 6 bước."
+  },
+  {
+    "id": "sum-tec-13",
+    "courseId": "tec201",
+    "lessonId": "tec201-b13",
+    "title": "Bài 13 · Biểu diễn quy ước ren",
+    "bullets": [
+      "2 loại theo vị trí: ren ngoài (ren trục) và ren trong (ren lỗ).",
+      "Ren hệ mét kí hiệu chữ M.",
+      "Đỉnh ren ngoài nhìn thấy biểu diễn bằng nét liền đậm."
+    ],
+    "mnemonic": "2 loại ren; ren hệ mét = M."
+  },
+  {
+    "id": "sum-tec-16",
+    "courseId": "tec201",
+    "lessonId": "tec201-b16",
+    "title": "Bài 16 · Vẽ kĩ thuật bằng máy tính (CAD)",
+    "bullets": [
+      "Quy trình lập bản vẽ bằng máy tính gồm 5 bước: khởi động → tạo mới → thiết lập thông số → phân tích/vẽ → kết xuất.",
+      "Giao diện AutoCAD có 4 khu vực: thực đơn, thanh công cụ, vùng đồ họa, dòng lệnh.",
+      "3 nhóm lệnh: vẽ, hiệu chỉnh, ghi kích thước."
+    ],
+    "mnemonic": "5 bước; giao diện 4 phần; lệnh CAD 3 nhóm."
+  },
+  {
+    "id": "sum-tec-17",
+    "courseId": "tec201",
+    "lessonId": "tec201-b17",
+    "title": "Bài 17–22 · Thiết kế kĩ thuật & Dự án",
+    "bullets": [
+      "Hoạt động thiết kế có 3 bước chủ yếu, 2 vai trò (phát triển sản phẩm & phát triển công nghệ).",
+      "Quy trình thiết kế chuẩn gồm 7 bước: xác định vấn đề → tìm hiểu tổng quan → xác định yêu cầu → đề xuất/chọn giải pháp → tạo nguyên mẫu → kiểm chứng → lập hồ sơ kĩ thuật.",
+      "2 nhóm yếu tố ảnh hưởng: sản phẩm (6 yếu tố: thẩm mĩ, nhân trắc, an toàn, vòng đời, năng lượng, bền vững) và nguồn lực. 3 yếu tố nhân trắc: kích cỡ, chuyển động, phản ứng giác quan.",
+      "4 nguyên tắc tối ưu: lặp đi lặp lại, đơn giản hóa, giải pháp tối ưu, tối thiểu tài chính.",
+      "5 phương pháp tư duy: động não, sơ đồ tư duy, điều tra, kĩ thuật đặt câu hỏi, SCAMPER."
+    ],
+    "mnemonic": "7 bước thiết kế – 6 yếu tố sản phẩm – 3 nhân trắc – 4 nguyên tắc – 5 phương pháp."
+  },
+  {
+    "id": "sum-eng-u1",
+    "courseId": "eng201",
+    "lessonId": "eng201-u1",
+    "title": "Unit 1 · Family Life — Từ vựng & Ngữ pháp",
+    "bullets": [
+      "Từ vựng: breadwinner (trụ cột), homemaker (nội trợ), household chores (việc nhà), groceries (thực phẩm), laundry (giặt ủi), washing-up (rửa chén), gratitude (lòng biết ơn), responsibility, bond (gắn kết).",
+      "Cụm từ: do the cooking/shopping/laundry/washing-up; take responsibility for; split household chores; strengthen family bonds.",
+      "Present Simple: S + V(s/es) — thói quen, sự thật, lịch trình (always, usually, often, every...).",
+      "Present Continuous: S + am/is/are + V-ing — đang diễn ra, tạm thời (now, right now, at the moment, Look!, Listen!).",
+      "Stative verbs (know, understand, want, need, believe, remember, like...) thường KHÔNG dùng tiếp diễn."
+    ],
+    "mnemonic": "Every/usually → Simple; now/Look! → Continuous; stative verb → Simple."
+  },
+  {
+    "id": "sum-eng-u2",
+    "courseId": "eng201",
+    "lessonId": "eng201-u2",
+    "title": "Unit 2 · Humans and the Environment",
+    "bullets": [
+      "Từ vựng: eco-friendly, sustainable (bền vững), carbon footprint, emission (khí thải), resource, single-use, refillable, organic, harmful/harmless, awareness, household appliance.",
+      "Will + V: quyết định ngay lúc nói, lời hứa/đề nghị, dự đoán theo ý kiến (I think/believe).",
+      "Be going to + V: kế hoạch đã có trước hoặc dự đoán có bằng chứng hiện tại (Look at those clouds!).",
+      "Bị động: S + be + V3/V-ed (+ by O). Hiện tại đơn am/is/are + V3; quá khứ was/were + V3; tương lai will be + V3; modal + be + V3."
+    ],
+    "mnemonic": "Will = quyết định ngay/lời hứa; going to = đã định/có dấu hiệu; bị động = BE + V3."
+  },
+  {
+    "id": "sum-eng-u4",
+    "courseId": "eng201",
+    "lessonId": "eng201-u4",
+    "title": "Unit 4 · For A Better Community",
+    "bullets": [
+      "Từ vựng: volunteer/voluntary, community, donate/donation, generous, orphanage, remote, disaster, confidence, rewarding.",
+      "Past Simple: S + V2/V-ed (đã kết thúc). Past Continuous: S + was/were + V-ing (đang diễn ra ở quá khứ).",
+      "Xen vào: was/were + V-ing + when + V2. Song song: While + was/were + V-ing, was/were + V-ing.",
+      "Hậu tố tính từ: -ed (cảm xúc người), -ing (tính chất gây cảm xúc), -ful (có/đầy), -less (không/thiếu)."
+    ],
+    "mnemonic": "-ed = người cảm thấy; -ing = thứ gây cảm giác; while thường đi với hành động kéo dài."
+  },
+  {
+    "id": "sum-eng-u5",
+    "courseId": "eng201",
+    "lessonId": "eng201-u5",
+    "title": "Unit 5 · Inventions",
+    "bullets": [
+      "Từ vựng: invent/invention/inventor, AI, processor, hardware/software, storage space, convenient, valuable/invaluable, driverless, versatile, detect, monitor.",
+      "Present Perfect: S + have/has + V3 (just, already, yet, ever, never, so far; for + khoảng; since + mốc).",
+      "V-ing sau: enjoy, avoid, finish, mind, suggest, consider, giới từ (for, by, look forward to).",
+      "To-V sau: decide, plan, promise, agree, hope, want, need; allow/enable/permit + sb + to V."
+    ],
+    "mnemonic": "Have/has + V3; since + mốc, for + khoảng; enjoy/avoid + V-ing; decide/promise + to-V."
+  },
+  {
+    "id": "sum-eng-traps",
+    "courseId": "eng201",
+    "title": "Bẫy hay nhầm — ENG201",
+    "bullets": [
+      "Sau does/did/didn't và modal (will/can/should) luôn dùng V nguyên mẫu.",
+      "Phân biệt since (mốc: since 2020) và for (khoảng: for three years).",
+      "Sau giới từ dùng V-ing; cụm 'look forward to' có 'to' là giới từ nên + V-ing.",
+      "Phân biệt be used to + V-ing/N (quen với), be used for + V-ing (dùng để), be used to + V (được dùng làm gì).",
+      "Đọc cả ngữ cảnh hội thoại để chọn đúng chức năng giao tiếp, không chỉ dịch từ đơn."
+    ],
+    "mnemonic": "Dấu hiệu thì → dạng động từ → từ loại → collocation."
+  },
+  {
+    "id": "sum-his-01",
+    "courseId": "his201",
+    "lessonId": "his201-p1",
+    "title": "Chủ đề 1 · Bài 1 · Cách mạng tư sản",
+    "bullets": [
+      "4 tiền đề: kinh tế (CNTB phát triển nhưng bị cản trở), chính trị (chế độ cũ bất mãn), xã hội (mâu thuẫn giai cấp), tư tưởng (chống phong kiến, Ánh sáng).",
+      "Mục tiêu chung: xóa bỏ rào cản kìm hãm CNTB, mở đường cho CNTB phát triển.",
+      "2 nhiệm vụ: dân tộc (xóa cát cứ/thống nhất thị trường/giải phóng dân tộc) và dân chủ (xóa quân chủ chuyên chế, xác lập dân chủ tư sản).",
+      "Lãnh đạo: Anh (tư sản + quý tộc mới); Bắc Mỹ (tư sản + chủ nô); Pháp (tư sản nắm quyền lãnh đạo).",
+      "Động lực: lãnh đạo + quần chúng nhân dân (quần chúng càng đông đảo → cách mạng càng triệt để)."
+    ],
+    "mnemonic": "4 tiền đề – 2 nhiệm vụ – tư sản lãnh đạo, quần chúng là động lực."
+  },
+  {
+    "id": "sum-his-02",
+    "courseId": "his201",
+    "lessonId": "his201-p2",
+    "title": "Chủ đề 1 · Bài 2 · Sự xác lập & phát triển CNTB",
+    "bullets": [
+      "Chiến tranh giành độc lập 13 thuộc địa Anh mở rộng CNTB sang Bắc Mỹ cuối TK XVIII.",
+      "Cách mạng công nghiệp bắt đầu ở Anh từ thập kỉ 60 TK XVIII.",
+      "Cuối TK XIX – đầu TK XX: tự do cạnh tranh → độc quyền (cácten, xanhđica ở Đức/Pháp; tơrớt ở Mỹ) → đế quốc chủ nghĩa.",
+      "Mốc châu Á: Duy tân Minh Trị 1868 (Nhật Bản); Cách mạng Tân Hợi 1911 (Trung Quốc).",
+      "CNTB hiện đại (từ sau Thế chiến II): kết hợp sức mạnh độc quyền tư nhân với nhà nước tư sản; có tiềm năng KH-CN nhưng vẫn khủng hoảng và bất bình đẳng."
+    ],
+    "mnemonic": "Anh – CM công nghiệp; 1868 Minh Trị; 1911 Tân Hợi; cuối XIX–XX: độc quyền/đế quốc."
+  },
+  {
+    "id": "sum-his-03",
+    "courseId": "his201",
+    "lessonId": "his201-p3",
+    "title": "Chủ đề 2 · Bài 9 · So sánh ba nền văn minh cổ Việt Nam",
+    "bullets": [
+      "Điểm chung: đều hình thành bên lưu vực sông lớn/biển trên nền bản địa và có giao lưu bên ngoài."
+    ],
+    "table": {
+      "headers": ["Nội dung", "Văn Lang – Âu Lạc", "Chăm-pa", "Phù Nam"],
+      "rows": [
+        ["Địa bàn", "Bắc Bộ & Bắc Trung Bộ (sông Hồng, Mã, Cả)", "Miền Trung & Nam Trung Bộ", "Nam Bộ, hạ lưu sông Mê Công"],
+        ["Cơ sở văn hóa", "Phùng Nguyên → Đông Sơn", "Sa Huỳnh + ảnh hưởng Ấn Độ", "Tiền Óc Eo / Óc Eo + Ấn Độ"],
+        ["Nhà nước / Kinh đô", "VL: Phong Châu (Hùng Vương); ÂL: Cổ Loa (An Dương Vương)", "Năm 192 Lâm Ấp; Sin-ha-pu-ra", "Hình thành TCN, mạnh TK III–V"],
+        ["Kinh tế nổi bật", "Lúa nước, đúc đồng (trống đồng)", "Lúa nước, thương mại biển", "Thương mại biển, cảng Óc Eo"],
+        ["Tinh thần", "Thờ tự nhiên, phồn thực, tổ tiên", "Tổ tiên, Hin-đu, Phật, Hồi, tháp gạch", "Đa thần, Hin-đu, Phật, thủy/hỏa táng"]
+      ]
+    },
+    "mnemonic": "Bắc = Văn Lang/Đông Sơn; Trung = Chăm-pa/Sa Huỳnh; Nam = Phù Nam/Óc Eo."
+  },
+  {
+    "id": "sum-his-04",
+    "courseId": "his201",
+    "lessonId": "his201-p4",
+    "title": "Chủ đề 2 · Bài 10 · Văn minh Đại Việt",
+    "bullets": [
+      "Thời gian: kỉ nguyên độc lập, thế kỉ X–XIX (trước 1858). Mở đầu: nhà Ngô (sau Bạch Đằng 938).",
+      "Tiến trình: Ngô–Đinh–Tiền Lê → Lý–Trần–Hồ → Lê sơ → Mạc–Lê Trung Hưng → Tây Sơn–Nguyễn.",
+      "4 bộ luật tiêu biểu: Hình thư (Lý), Hình luật (Trần), Quốc triều hình luật/Hồng Đức (Lê sơ), Hoàng Việt luật lệ/Gia Long (Nguyễn).",
+      "Kinh tế: lúa nước, Cục Bách tác (quan xưởng), làng nghề; thương cảng Vân Đồn (1149, nhà Lý); Thăng Long là đô thị lớn nhất TK X–XV.",
+      "Tư tưởng/văn hóa: Tam giáo đồng nguyên (Phật–Đạo–Nho); Công giáo 1533; chữ Nôm dùng rộng TK XIII (chính thống thời Tây Sơn); Quốc ngữ TK XVII."
+    ],
+    "mnemonic": "4 bộ luật – Tam giáo – 1149 Vân Đồn – XIII Nôm – XVII Quốc ngữ."
+  },
+  {
+    "id": "sum-inf-01",
+    "courseId": "inf201",
+    "lessonId": "inf201-b01",
+    "title": "Bài 1 · LAN, IP và lệnh CMD",
+    "bullets": [
+      "IP Conflict: hai máy trùng IP tĩnh gây mất mạng/chập chờn. Loopback 127.0.0.1 kiểm tra TCP/IP tại máy.",
+      "ping: kiểm tra kết nối/độ trễ (time=12ms); ping -t gửi liên tục; Ctrl+C để dừng.",
+      "ipconfig /all xem IPv4, Subnet Mask, Default Gateway, MAC, DHCP, DNS; /release giải phóng IP; /renew xin IP mới.",
+      "tracert dò router/chặng (* * * là chặn ICMP hoặc đứt); cls xóa màn hình; dấu > xuất kết quả ra tệp.",
+      "UNC: \\\\IP-hoặc-tên-máy\\Share. Giao thức SMB chia sẻ tệp/máy in; Print Spooler quản lí hàng đợi in. Kết hợp Sharing + NTFS theo quyền hạn chế nhất (Most Restrictive)."
+    ],
+    "mnemonic": "127.0.0.1 = Loopback; ipconfig /all = xem đủ; -t = liên tục; Ctrl+C = dừng."
+  },
+  {
+    "id": "sum-inf-02",
+    "courseId": "inf201",
+    "lessonId": "inf201-b02",
+    "title": "Bài 2 · Trình duyệt, Tìm kiếm nâng cao & CRAAP",
+    "bullets": [
+      "Phím tắt: Ctrl+Shift+Delete (xóa Cache/Cookies), Ctrl+H (History), Ctrl+Shift+T (mở lại tab vừa đóng), Ctrl+T (tab mới).",
+      "CRAAP: Currency (cập nhật), Relevance (liên quan), Authority (thẩm quyền), Accuracy (chính xác), Purpose (mục đích).",
+      "Toán tử Google: site:, filetype:, intitle:, \"cụm từ chính xác\", -từ_loại_trừ, OR (viết hoa).",
+      "DNS phân giải tên miền ↔ địa chỉ IP; HTTPS dùng SSL/TLS (mã hóa lai) bảo vệ đường truyền.",
+      "Đuôi .edu.vn (giáo dục), .gov.vn (cơ quan nhà nước), .org (tổ chức phi lợi nhuận). Lưu ý câu 80: tinnhiemmang.vn dùng tra cứu an toàn/lừa đảo (nguồn PDF ghi sai A)."
+    ],
+    "mnemonic": "CRAAP = C-R-A-A-P; site/filetype/intitle/\"...\"/-."
+  },
+  {
+    "id": "sum-inf-03",
+    "courseId": "inf201",
+    "lessonId": "inf201-b03",
+    "title": "Bài 3 · Email công vụ & Inbox Zero",
+    "bullets": [
+      "To: người nhận chính; CC: bản sao công khai; BCC: bản sao ẩn danh sách email.",
+      "Gmail đính kèm trực tiếp tối đa 25 MB (lớn hơn phải gửi link Drive).",
+      "Archive: ẩn khỏi Inbox nhưng vẫn lưu ở All Mail (KHÔNG xóa). Trash giữ thư tạm trước khi xóa hẳn.",
+      "Labels: gắn nhãn màu phân loại thư (Lưu ý Q105 nguồn sai). Filters: tự động gắn nhãn/sao/lưu trữ/chuyển tiếp (Lưu ý Q109 nguồn sai).",
+      "Inbox Zero: xử lí mỗi thư bằng 1 hành động (trả lời, giao việc, lên lịch, lưu trữ hoặc xóa). Cảnh giác Display Name Spoofing và tệp .exe lạ."
+    ],
+    "mnemonic": "To = chính; CC = công khai; BCC = ẩn; Archive ≠ Delete; Max 25 MB."
+  },
+  {
+    "id": "sum-inf-04",
+    "courseId": "inf201",
+    "lessonId": "inf201-b04",
+    "title": "Bài 4 · An toàn mạng, Mã độc & 2FA",
+    "bullets": [
+      "Virus: gắn vào tệp chủ; Worm: tự lan độc lập qua mạng; Trojan: ngụy trang phần mềm hữu ích; Spyware: theo dõi; Adware: quảng cáo; Ransomware: mã hóa đòi tiền chuộc; Keylogger: ghi phím.",
+      "Phishing: giả mạo lừa mật khẩu; Social Engineering: thao túng tâm lí; Brute force: thử mọi tổ hợp; Zero-day: lỗ hổng chưa có bản vá.",
+      "2FA/MFA: điều bạn biết + điều bạn có; Authenticator an toàn hơn SMS OTP trước nguy cơ SIM Swap.",
+      "Chiến lược sao lưu 3-2-1: có ít nhất 1 bản offline/air-gapped để chống Ransomware. Nguyên tắc Least Privilege và Zero Trust."
+    ],
+    "mnemonic": "Worm tự lan; Trojan giả dạng; Ransomware mã hóa; Authenticator > SMS OTP."
+  },
+  {
+    "id": "sum-inf-05",
+    "courseId": "inf201",
+    "lessonId": "inf201-b05",
+    "title": "Bài 5 · Microsoft Defender & Cứu dữ liệu USB",
+    "bullets": [
+      "Real-time protection giám sát liên tục; Quick scan (nhanh vùng phổ biến); Full scan (toàn bộ ổ); Custom scan (tùy chọn thư mục/USB).",
+      "Quarantine: cách ly tệp nguy hiểm (chưa xóa); Protection history: xem mối đe dọa/khôi phục false positive; Tamper Protection: chặn tắt bảo vệ.",
+      "Controlled folder access: chỉ ứng dụng tin cậy được sửa tệp trong thư mục bảo vệ.",
+      "Lệnh hiện tệp ẩn trên USB: attrib -s -h -r /s /d G:\\*.* (chạy CMD với quyền Administrator; /s thư mục con, /d cả thư mục)."
+    ],
+    "mnemonic": "Quick = nhanh; Full = toàn bộ; Quarantine = cách ly; attrib -s -h -r /s /d."
+  },
+  {
+    "id": "sum-inf-06",
+    "courseId": "inf201",
+    "lessonId": "inf201-b06",
+    "title": "Bài 6 · Cloud, Google Drive & Sync",
+    "bullets": [
+      "Stream files: giữ tệp trên cloud, tải khi mở (tiết kiệm ổ cứng); Mirror files: giữ bản đầy đủ cả 2 nơi; Available offline: ghim xem ngoại tuyến.",
+      "Phân quyền Drive: Viewer (xem), Commenter (nhận xét), Editor (chỉnh sửa). Tránh bật 'Anyone with the link can Edit'.",
+      "Version History: khôi phục bản cũ. Shared Drives: tài sản tổ chức. Trash lưu tối đa 30 ngày.",
+      "Google Drive cá nhân miễn phí mặc định 15 GB (VERIFIED — nguồn Google Support).",
+      "Tìm nhanh bảng tính: type:spreadsheet; PDF theo chủ sở hữu: type:pdf owner:email. (Lưu ý Q221 & Q222 nguồn PDF ghi sai!)"
+    ],
+    "mnemonic": "Stream = tiết kiệm ổ; Mirror = 2 bản; Trash = 30 ngày; Free = 15 GB."
+  },
+  {
+    "id": "sum-inf-table",
+    "courseId": "inf201",
+    "title": "Bảng lệnh & phím tắt cần thuộc — INF201",
+    "bullets": [
+      "Nhớ lệnh theo mục đích: kiểm tra kết nối – xem cấu hình – xin IP – dò đường – lưu kết quả."
+    ],
+    "table": {
+      "headers": ["Lệnh / Phím tắt", "Mục đích"],
+      "rows": [
+        ["ping 127.0.0.1", "Kiểm tra TCP/IP nội bộ (Loopback)"],
+        ["ping 8.8.8.8 / ping -t", "Kiểm tra Internet / gửi liên tục"],
+        ["ipconfig /all", "Xem IPv4, Subnet, Gateway, MAC, DHCP, DNS"],
+        ["ipconfig /release & /renew", "Giải phóng & xin cấp IP mới từ DHCP"],
+        ["tracert ten-mien", "Dò các router/chặng trên đường đi"],
+        ["ping 192.168.1.1 > D:\\kq.txt", "Chuyển kết quả lệnh vào tệp"],
+        ["attrib -s -h -r /s /d G:\\*.*", "Hiện tệp/thư mục bị ẩn trên USB"],
+        ["Ctrl+C / cls", "Dừng lệnh đang chạy / xóa màn hình CMD"],
+        ["Ctrl+Shift+Delete / Ctrl+H / Ctrl+Shift+T", "Xóa cache / Lịch sử / Mở lại tab vừa đóng"]
+      ]
+    }
+  }
+]

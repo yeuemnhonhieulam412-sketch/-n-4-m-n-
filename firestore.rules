@@ -1,0 +1,225 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isEmailVerified()
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isValidString(val, maxLen) {
+      return val is string && val.size() <= maxLen;
+    }
+
+    function isValidId(val) {
+      return val is string && val.size() >= 1 && val.size() <= 128;
+    }
+
+    function isNonNegativeNumber(val) {
+      return (val is int || val is float) && val >= 0;
+    }
+
+    function isValidCourse(data) {
+      return data.keys().hasAll(['id', 'code', 'name', 'published'])
+        && isValidId(data.id)
+        && isValidString(data.code, 20)
+        && isValidString(data.name, 120)
+        && data.published is bool;
+    }
+
+    function isValidLesson(data) {
+      return data.keys().hasAll(['id', 'courseId', 'title', 'published'])
+        && isValidId(data.id)
+        && isValidId(data.courseId)
+        && isValidString(data.title, 240)
+        && data.published is bool;
+    }
+
+    function isValidQuestion(data) {
+      return data.keys().hasAll(['id', 'courseId', 'lessonId', 'type', 'stem', 'verificationStatus', 'published'])
+        && isValidId(data.id)
+        && isValidId(data.courseId)
+        && isValidId(data.lessonId)
+        && data.type in ['single', 'multiple', 'short']
+        && isValidString(data.stem, 4000)
+        && data.verificationStatus in ['VERIFIED', 'PROBABLE', 'REVIEW', 'INCORRECT']
+        && data.published is bool;
+    }
+
+    function isValidUserCreate(uid, data) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'role', 'dailyGoal'])
+        && data.uid == uid
+        && isValidString(data.email, 254)
+        && isValidString(data.displayName, 120)
+        && data.role == 'student'
+        && isNonNegativeNumber(data.dailyGoal)
+        && data.dailyGoal <= 500;
+    }
+
+    function isValidUserUpdate(uid, data, existing) {
+      return data.uid == uid
+        && existing.uid == uid
+        && data.role == existing.role
+        && isValidString(data.displayName, 120)
+        && isNonNegativeNumber(data.dailyGoal)
+        && data.dailyGoal <= 500;
+    }
+
+    function isValidProgress(data, questionId) {
+      return data.keys().hasAll(['questionId', 'courseId', 'attempts', 'updatedAt'])
+        && data.questionId == questionId
+        && isValidId(data.courseId)
+        && isNonNegativeNumber(data.attempts)
+        && isValidString(data.updatedAt, 64);
+    }
+
+    function isValidWrongQuestion(data, questionId) {
+      return data.keys().hasAll(['questionId', 'courseId', 'wrongCount', 'mastered', 'updatedAt'])
+        && data.questionId == questionId
+        && isValidId(data.courseId)
+        && isNonNegativeNumber(data.wrongCount)
+        && data.mastered is bool
+        && (!('note' in data) || isValidString(data.note, 2000))
+        && isValidString(data.updatedAt, 64);
+    }
+
+    function isValidExamAttempt(data, examId) {
+      return data.keys().hasAll(['id', 'title', 'mode', 'totalQuestions', 'scorePercent', 'submittedAt'])
+        && data.id == examId
+        && isValidString(data.title, 160)
+        && data.mode in ['single', 'mixed']
+        && isNonNegativeNumber(data.totalQuestions)
+        && data.totalQuestions <= 250
+        && isNonNegativeNumber(data.scorePercent)
+        && data.scorePercent <= 100
+        && isValidString(data.submittedAt, 64);
+    }
+
+    function isValidNote(data, noteId) {
+      return data.keys().hasAll(['noteId', 'courseId', 'content', 'updatedAt'])
+        && data.noteId == noteId
+        && isValidId(data.courseId)
+        && isValidString(data.content, 2000)
+        && isValidString(data.updatedAt, 64);
+    }
+
+    function isValidAuditLog(data, logId) {
+      return data.keys().hasAll(['id', 'actorUid', 'action', 'targetType', 'targetId', 'createdAt'])
+        && data.id == logId
+        && data.actorUid == request.auth.uid
+        && isValidString(data.action, 80)
+        && isValidString(data.targetType, 40)
+        && isValidString(data.targetId, 120)
+        && isValidString(data.createdAt, 64);
+    }
+
+    function isValidSettings(data) {
+      return data.keys().hasAll(['siteName', 'maintenanceMode'])
+        && isValidString(data.siteName, 100)
+        && data.maintenanceMode is bool
+        && (!('announcement' in data) || isValidString(data.announcement, 500));
+    }
+
+    function isValidImportDraft(data, draftId) {
+      return data.keys().hasAll(['id', 'fileName', 'format', 'status', 'createdBy', 'createdAt'])
+        && data.id == draftId
+        && isValidString(data.fileName, 200)
+        && data.format in ['json', 'csv', 'text']
+        && data.status in ['draft', 'approved', 'rejected']
+        && data.createdBy == request.auth.uid
+        && isValidString(data.createdAt, 64);
+    }
+
+    match /courses/{courseId} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow create, update: if isAdmin() && isValidCourse(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    match /lessons/{lessonId} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow create, update: if isAdmin() && isValidLesson(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    match /questions/{questionId} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow create, update: if isAdmin() && isValidQuestion(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid) && isValidUserCreate(uid, request.resource.data);
+      allow update: if (isOwner(uid) && isValidUserUpdate(uid, request.resource.data, resource.data))
+        || (isAdmin() && request.resource.data.uid == uid && request.resource.data.role in ['student', 'admin']);
+      allow delete: if isAdmin();
+
+      match /progress/{questionId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if isOwner(uid) && isValidProgress(request.resource.data, questionId);
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+
+      match /wrongQuestions/{questionId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if isOwner(uid) && isValidWrongQuestion(request.resource.data, questionId);
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+
+      match /examHistory/{examId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid) && isValidExamAttempt(request.resource.data, examId);
+        allow update: if false;
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+
+      match /notes/{noteId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if isOwner(uid) && isValidNote(request.resource.data, noteId);
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+    }
+
+    match /admins/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create, update: if isAdmin() && request.resource.data.uid == uid;
+      allow delete: if isAdmin();
+    }
+
+    match /adminAuditLogs/{logId} {
+      allow read: if isAdmin();
+      allow create: if isAdmin() && isValidAuditLog(request.resource.data, logId);
+      allow update, delete: if false;
+    }
+
+    match /appSettings/{documentId} {
+      allow read: if documentId == 'public' || isAdmin();
+      allow create, update: if isAdmin() && isValidSettings(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    match /importDrafts/{draftId} {
+      allow read: if isAdmin();
+      allow create, update: if isAdmin() && isValidImportDraft(request.resource.data, draftId);
+      allow delete: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

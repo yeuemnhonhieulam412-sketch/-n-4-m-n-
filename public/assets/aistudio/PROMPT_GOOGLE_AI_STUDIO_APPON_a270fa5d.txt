@@ -1,0 +1,98 @@
+PROMPT XÂY DỰNG WEBSITE ÔN THI APPON – GOOGLE AI STUDIO
+
+VAI TRÒ
+Bạn là kỹ sư full-stack cấp cao, chuyên gia UX/UI giáo dục và chuyên gia Firebase. Hãy tạo một website ôn thi hoàn chỉnh, chạy được thật, giao diện tiếng Việt, responsive cho laptop/điện thoại. Tên website: APPON – STUDY HUB.
+
+TÀI LIỆU ĐẦU VÀO
+Tôi sẽ tải lên 4 file Word:
+1) TEC201 – đề cương 180 câu đã giải, 3 chương, 20 bài.
+2) ENG201 – tài liệu từ vựng/ngữ pháp, bài luyện theo Unit, bài tập viết và Test 1–6; giữ nguyên toàn bộ cấu trúc và số câu trong tài liệu.
+3) HIS201 – 116 câu trắc nghiệm và 10 câu trả lời ngắn/tự luận, có giải thích.
+4) INF201 – 240 câu trắc nghiệm thuộc 6 bài, có đáp án tham khảo và ghi nhớ.
+ĐỌC HẾT CẢ 4 FILE trước khi xây dữ liệu. Không tự ý bỏ câu, gộp các câu trùng số nhưng khác phần, đổi số câu hoặc tự tạo câu mới. Nếu phát hiện lỗi OCR, thiếu đáp án, câu mơ hồ hoặc hai nguồn mâu thuẫn, đánh dấu REVIEW và ghi rõ; không đoán rồi trình bày như đáp án chắc chắn.
+
+CẤU HÌNH DỰ ÁN
+- Firebase project ID hiện có: appon-ccacf.
+- Dùng Firebase Authentication đăng nhập bằng Google.
+- Dùng Cloud Firestore lưu câu hỏi, ghi nhớ, người dùng và tiến độ.
+- Dùng Firebase Hosting nếu tích hợp triển khai được trong môi trường Google AI Studio. Nếu AI Studio không thể tự triển khai, hãy tạo đầy đủ mã nguồn, file cấu hình, Firestore Rules và hướng dẫn triển khai từng bước; tuyệt đối không tuyên bố website đã online khi chưa deploy.
+- Không yêu cầu người dùng dán file:// URL vào Authorized domains. Authorized domains chỉ dùng cho xác thực; website phải được deploy lên Hosting mới có URL HTTPS thật.
+
+TÀI KHOẢN ADMIN – BẮT BUỘC
+ADMIN_EMAIL = "THAY_BANG_DIA_CHI_GMAIL_CUA_TOI"
+Tôi sẽ thay placeholder trên bằng đúng địa chỉ Gmail của tôi trước khi cấu hình/deploy.
+- Khi người dùng đăng nhập Google, hệ thống phải nhận diện tài khoản có email khớp chính xác ADMIN_EMAIL và email đã được Google xác minh thì cấp giao diện Admin.
+- Admin có quyền quản trị website: quản lý môn học, bài học, chủ đề, câu hỏi, 4 phương án, đáp án, giải thích, tài liệu ghi nhớ; thêm/sửa/xóa/ẩn/hiện; nhập hàng loạt; xuất sao lưu; quản lý thông báo; xem danh sách người dùng và tiến độ tổng hợp; xem nhật ký thay đổi.
+- Người dùng bình thường chỉ được quản lý tiến độ và ghi chú cá nhân của chính họ; không được sửa câu hỏi/đáp án, không được xem dữ liệu riêng tư của người khác.
+- PHÂN QUYỀN PHẢI ĐƯỢC BẢO VỆ Ở BACKEND/FIRESTORE SECURITY RULES, không chỉ ẩn nút trên giao diện. Firestore Rules phải chặn mọi thao tác ghi dữ liệu học liệu nếu người đăng nhập không phải admin đã xác minh. Mọi đường dẫn users/{uid} phải giới hạn theo request.auth.uid == uid, trừ quyền đọc tổng hợp được định nghĩa riêng cho admin.
+- Không bao giờ đặt service-account private key, mật khẩu, token quản trị hoặc secret trong mã frontend. Không cho phép người dùng tự sửa trường role/isAdmin của chính họ. Nếu triển khai custom claims, chỉ cấp qua môi trường server/Cloud Functions có kiểm tra allowlist ADMIN_EMAIL.
+- Nếu chưa nhận được Gmail admin thật, giữ placeholder và hỏi tôi đúng một lần trước bước deploy; không tự đoán email.
+
+THIẾT KẾ GIAO DIỆN
+- Thiết kế hiện đại, sáng, sạch, dễ đọc, ưu tiên tốc độ và thao tác ít bước; không làm giao diện quá rườm rà.
+- Màu theo môn: TEC201 xanh ngọc; ENG201 xanh dương; HIS201 nâu/vàng ấm; INF201 xanh tím. Nền trắng/xám rất nhạt.
+- Thanh điều hướng chính: Tổng quan, Học theo bài, Luyện câu hỏi, Câu sai, Ghi nhớ, Thi thử, Lịch sử, Tài khoản. Admin thấy thêm mục Quản trị.
+- Dashboard hiển thị tiến độ từng môn, số câu đã học, tỷ lệ đúng, câu sai cần ôn lại, bài đang học và mục tiêu hôm nay.
+- Có thanh tìm kiếm câu hỏi/thuật ngữ và bộ lọc theo môn, chương, bài, dạng câu hỏi, trạng thái REVIEW.
+
+CHỨC NĂNG HỌC TẬP – GIỮ ĐẦY ĐỦ
+1. Học từng câu: mỗi màn hình chỉ hiện một câu; không hiển thị đáp án, lời giải hoặc gợi ý trước khi người học chọn.
+2. Đảo thứ tự 4 phương án mỗi lượt nhưng phải giữ đúng quan hệ option ID với đáp án gốc. Không chỉ đảo nhãn chữ A/B/C/D mà làm sai answer mapping.
+3. Sau khi chọn: báo đúng/sai; hiện đáp án đúng, giải thích ngắn gọn, phần ghi nhớ liên quan. Nếu sai, lưu tự động vào ngân hàng câu sai của đúng môn.
+4. Câu chọn nhiều đáp án phải hỗ trợ checkbox và chỉ tính đúng khi tập hợp đáp án chính xác; không chấm đúng nếu thiếu hoặc thừa phương án.
+5. Chế độ học theo bài: chia thành nhóm nhỏ 4–8 câu; sau khi hoàn thành nhóm có nút học nhóm tiếp, xem lại câu sai trong bài và đọc phần ghi nhớ.
+6. Câu sai độc lập theo từng môn. Có nút làm lại, đánh dấu đã nắm, bỏ đánh dấu, thêm ghi chú cá nhân và đánh dấu câu phân vân.
+7. Ghi nhớ: hiển thị tóm tắt theo chương/bài, công thức, lệnh, mốc lịch sử, từ vựng và cấu trúc ngữ pháp cần thuộc.
+8. Flashcards: một mặt là thuật ngữ/câu hỏi, mặt sau là định nghĩa/giải thích; có nút đã nhớ/chưa nhớ.
+9. Thi thử có đồng hồ, tiến độ, đánh dấu câu xem lại, nộp bài, chấm điểm cuối bài; trong lúc thi không hiện lời giải. Kết thúc mới hiện kết quả và giải thích.
+10. Cấu hình đề thi mặc định: TEC201 60 câu/60 phút; ENG201 30 câu/40 phút; HIS201 40 câu/60 phút; INF201 40 câu/50 phút. Admin có thể chỉnh số câu và thời gian.
+11. Chế độ trộn đề: chọn số câu, môn, bài, độ khó nếu dữ liệu có mức độ; không lặp câu trong cùng một bài thi.
+12. Lịch sử làm bài: lưu ngày giờ, môn, số câu, điểm, thời gian, danh sách câu sai và câu bỏ trống.
+13. Tìm kiếm và lọc câu; lọc câu chưa làm, câu sai, câu đã đánh dấu, câu REVIEW.
+14. Xuất dữ liệu cá nhân ra JSON/CSV; nhập lại bản sao lưu có xác nhận và kiểm tra cấu trúc trước khi ghi đè.
+15. Tự động lưu sau mỗi câu trả lời và mọi thay đổi; khi mạng mất, ghi tạm local và tự đồng bộ khi mạng trở lại. Có trạng thái rõ: Đang lưu / Đã đồng bộ / Chưa đồng bộ.
+16. Đồng bộ tiến độ giữa các thiết bị sau khi đăng nhập cùng Google account. Mỗi user chỉ nhìn thấy dữ liệu cá nhân của mình.
+17. Có thể cài như PWA nếu tương thích; cho phép xem phần ghi nhớ và dữ liệu đã tải khi offline. Không giả vờ đồng bộ cloud khi offline.
+18. Hỗ trợ font dễ đọc, phím tắt cơ bản, thiết kế mobile-first và accessibility.
+
+QUẢN TRỊ WEBSITE – ADMIN DASHBOARD
+- Tổng quan: tổng số câu hỏi, tổng tài liệu, số user, hoạt động gần đây, tỷ lệ hoàn thành theo môn.
+- Quản lý dữ liệu: CRUD môn học/chương/bài/câu hỏi/phương án/đáp án/giải thích; xem trước như giao diện học viên; lưu nháp; xuất bản; khôi phục bản trước.
+- Nhập tài liệu: upload DOCX/PDF/JSON/CSV; trích xuất vào bản nháp; hiển thị số câu phát hiện và bảng so khớp; yêu cầu Admin duyệt trước khi publish; không tự ghi đè câu cũ.
+- Kiểm định đáp án: mỗi câu có trạng thái VERIFIED (đã đối chiếu nguồn chính thức), PROBABLE (đáp án tham khảo hợp lý), REVIEW (mơ hồ/cần người duyệt), INCORRECT (đã phát hiện sai). Hiển thị nguồn và ghi chú vì sao có trạng thái đó.
+- Quản lý người dùng: xem UID, email, ngày đăng nhập gần nhất, tiến độ tổng quan; Admin có thể đổi vai trò bằng thao tác bảo vệ ở backend, không cho user tự nâng quyền.
+- Cài đặt: tên website, logo, màu môn, thời gian thi, số câu thi, thông báo, bảo trì.
+- Nhật ký: ai thay đổi câu nào, thời điểm nào, giá trị trước/sau. Có thể khôi phục phiên bản.
+- Có nút sao lưu toàn bộ dữ liệu học liệu và khôi phục từ file backup; cần xác nhận trước thao tác xóa hàng loạt.
+
+MÔ HÌNH DỮ LIỆU GỢI Ý FIRESTORE
+- courses/{courseId}
+- lessons/{lessonId}
+- questions/{questionId}: courseId, lessonId, sourceNumber, stem, type(single/multiple/short), options[], correctOptionIds[], explanation, memoryNote, sourceFile, verificationStatus, updatedAt, updatedBy.
+- users/{uid}: displayName, email, photoURL, createdAt, lastLoginAt (không cho user sửa role/isAdmin).
+- users/{uid}/progress/{questionId}: selectedOptionIds, status, attempts, correctCount, wrongCount, confidence, lastAnsweredAt.
+- users/{uid}/wrongQuestions/{questionId}
+- users/{uid}/examHistory/{examId}
+- users/{uid}/notes/{noteId}
+- adminAuditLogs/{logId} (chỉ admin đọc).
+- appSettings/{documentId} (ghi bởi admin).
+Dùng document ID ổn định, không dùng số câu đơn lẻ làm ID vì số câu có thể lặp giữa các bài.
+
+BẢO MẬT VÀ ĐỘ TIN CẬY
+- Viết Firestore Security Rules chi tiết và giải thích quyền đọc/ghi từng collection. Kiểm thử cả trường hợp user thường cố ghi câu hỏi hoặc tự đổi role.
+- Chỉ admin được tạo/sửa/xóa dữ liệu học liệu và cài đặt. User chỉ đọc học liệu đã publish và ghi tiến độ cá nhân.
+- Không hiển thị email admin trong giao diện người học nếu không cần thiết.
+- Không ghi API key bí mật vào client. Firebase Web API key có thể nằm trong cấu hình web theo hướng dẫn Firebase, nhưng phải kết hợp Rules đúng cách.
+- Khi phân tích file, duy trì số câu và nguyên văn câu hỏi/4 phương án; nếu không đọc được hãy gắn cờ lỗi để admin bổ sung, không tự bịa.
+- Chú ý các đáp án tham khảo không phải mặc nhiên là đáp án chính thức. Đặc biệt ENG201/HIS201/INF201 cần giữ trạng thái tham khảo hoặc REVIEW khi chưa có đáp án giảng viên.
+
+YÊU CẦU TRIỂN KHAI
+1. Trước tiên đọc và thống kê cả 4 file: số câu theo môn, số bài, câu tự luận, câu chưa có đáp án, câu trùng số, câu có đáp án mơ hồ.
+2. Tạo bản dữ liệu chuẩn có thể nhập lại (JSON) và hiển thị báo cáo đối chiếu cho Admin trước khi publish.
+3. Tạo website hoàn chỉnh, không chỉ dựng ảnh demo. Các nút phải hoạt động thật, có trạng thái loading/error/success.
+4. Cấu hình Firebase project appon-ccacf; dùng Google Auth và Firestore; tạo Security Rules. Nếu cần cấu hình Firebase Web App, yêu cầu tôi dán firebaseConfig từ Console, không bịa thông tin.
+5. Ghi rõ file nào đã tạo, file nào cần cấu hình, các bước deploy; không tuyên bố đã online nếu chưa có URL Hosting thật.
+6. Khi hoàn tất, cung cấp link preview/deploy nếu môi trường thực sự tạo được; nếu không, cung cấp toàn bộ mã nguồn và các bước rõ ràng để triển khai.
+
+ƯU TIÊN
+Hãy làm một ứng dụng dễ học, nhanh, ổn định và bảo vệ dữ liệu tốt. Không thêm chức năng rườm rà không cần thiết. Không hỏi lại những gì đã có trong 4 file; chỉ hỏi email Google Admin nếu cần để cấu hình chính xác.

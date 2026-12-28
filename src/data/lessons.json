@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tec201-b01",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 1,
+    "title": "Bài 1 · Công nghệ và đời sống",
+    "questionCount": 13
+  },
+  {
+    "id": "tec201-b02",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 2,
+    "title": "Bài 2 · Hệ thống kĩ thuật",
+    "questionCount": 11
+  },
+  {
+    "id": "tec201-b03",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 3,
+    "title": "Bài 3 · Công nghệ phổ biến",
+    "questionCount": 12
+  },
+  {
+    "id": "tec201-b04",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 4,
+    "title": "Bài 4 · Một số công nghệ mới",
+    "questionCount": 8
+  },
+  {
+    "id": "tec201-b05",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 5,
+    "title": "Bài 5 · Đánh giá công nghệ",
+    "questionCount": 11
+  },
+  {
+    "id": "tec201-b06",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 6,
+    "title": "Bài 6 · Cách mạng công nghiệp",
+    "questionCount": 7
+  },
+  {
+    "id": "tec201-b07",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch1",
+    "chapterName": "Chương I · Đại cương về công nghệ",
+    "order": 7,
+    "title": "Bài 7 · Ngành nghề kĩ thuật, công nghệ",
+    "questionCount": 4
+  },
+  {
+    "id": "tec201-b10",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 10,
+    "title": "Bài 10 · Hình cắt và mặt cắt",
+    "questionCount": 12
+  },
+  {
+    "id": "tec201-b11",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 11,
+    "title": "Bài 11 · Hình chiếu trục đo",
+    "questionCount": 10
+  },
+  {
+    "id": "tec201-b12",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 12,
+    "title": "Bài 12 · Hình chiếu phối cảnh",
+    "questionCount": 17
+  },
+  {
+    "id": "tec201-b13",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 13,
+    "title": "Bài 13 · Biểu diễn quy ước ren",
+    "questionCount": 5
+  },
+  {
+    "id": "tec201-b16",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 16,
+    "title": "Bài 16 · Vẽ kĩ thuật với sự trợ giúp của máy tính",
+    "questionCount": 10
+  },
+  {
+    "id": "tec201-b08",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 8,
+    "title": "Bài 8 · Bản vẽ kĩ thuật và tiêu chuẩn trình bày bản vẽ kĩ thuật",
+    "questionCount": 12
+  },
+  {
+    "id": "tec201-b09",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch2",
+    "chapterName": "Chương II · Vẽ kĩ thuật",
+    "order": 9,
+    "title": "Bài 9 · Hình chiếu vuông góc",
+    "questionCount": 11
+  },
+  {
+    "id": "tec201-b17",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 17,
+    "title": "Bài 17 · Khái quát về thiết kế kĩ thuật",
+    "questionCount": 6
+  },
+  {
+    "id": "tec201-b18",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 18,
+    "title": "Bài 18 · Quy trình thiết kế kĩ thuật",
+    "questionCount": 6
+  },
+  {
+    "id": "tec201-b19",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 19,
+    "title": "Bài 19 · Những yếu tố ảnh hưởng đến thiết kế kĩ thuật",
+    "questionCount": 8
+  },
+  {
+    "id": "tec201-b20",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 20,
+    "title": "Bài 20 · Nguyên tắc thiết kế kĩ thuật",
+    "questionCount": 6
+  },
+  {
+    "id": "tec201-b21",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 21,
+    "title": "Bài 21 · Phương pháp, phương tiện hỗ trợ thiết kế kĩ thuật",
+    "questionCount": 7
+  },
+  {
+    "id": "tec201-b22",
+    "courseId": "tec201",
+    "chapterId": "tec201-ch3",
+    "chapterName": "Chương III · Thiết kế kĩ thuật",
+    "order": 22,
+    "title": "Bài 22 · Dự án học tập: Thiết kế sản phẩm đơn giản",
+    "questionCount": 4
+  },
+  {
+    "id": "eng201-u1",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch1",
+    "chapterName": "Phần 1 · Luyện tập theo Unit",
+    "order": 1,
+    "title": "Unit 1 · Family Life",
+    "questionCount": 55
+  },
+  {
+    "id": "eng201-u2",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch1",
+    "chapterName": "Phần 1 · Luyện tập theo Unit",
+    "order": 2,
+    "title": "Unit 2 · Humans and the Environment",
+    "questionCount": 55
+  },
+  {
+    "id": "eng201-u4",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch1",
+    "chapterName": "Phần 1 · Luyện tập theo Unit",
+    "order": 4,
+    "title": "Unit 4 · For A Better Community",
+    "questionCount": 55
+  },
+  {
+    "id": "eng201-u5",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch1",
+    "chapterName": "Phần 1 · Luyện tập theo Unit",
+    "order": 5,
+    "title": "Unit 5 · Inventions",
+    "questionCount": 55
+  },
+  {
+    "id": "eng201-t1",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 11,
+    "title": "Test 1 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "eng201-t2",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 12,
+    "title": "Test 2 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "eng201-t3",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 13,
+    "title": "Test 3 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "eng201-t4",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 14,
+    "title": "Test 4 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "eng201-t5",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 15,
+    "title": "Test 5 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "eng201-t6",
+    "courseId": "eng201",
+    "chapterId": "eng201-ch2",
+    "chapterName": "Phần 2 · Đề luyện tập Test 1–6",
+    "order": 16,
+    "title": "Test 6 · Tổng hợp",
+    "questionCount": 30
+  },
+  {
+    "id": "his201-p1",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "chapterName": "Chủ đề 1 · Cách mạng tư sản & CNTB",
+    "order": 1,
+    "title": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "questionCount": 25
+  },
+  {
+    "id": "his201-p2",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "chapterName": "Chủ đề 1 · Cách mạng tư sản & CNTB",
+    "order": 2,
+    "title": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "questionCount": 30
+  },
+  {
+    "id": "his201-p3",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "chapterName": "Chủ đề 2 · Văn minh trên đất nước Việt Nam",
+    "order": 3,
+    "title": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "questionCount": 34
+  },
+  {
+    "id": "his201-p4",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "chapterName": "Chủ đề 2 · Văn minh trên đất nước Việt Nam",
+    "order": 4,
+    "title": "Bài 10 · Văn minh Đại Việt",
+    "questionCount": 37
+  },
+  {
+    "id": "inf201-b01",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 1,
+    "title": "Bài 1 · CHIA SẺ MẠNG LAN & LỆNH CMD",
+    "questionCount": 36
+  },
+  {
+    "id": "inf201-b02",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 2,
+    "title": "Bài 2 · TRÌNH DUYỆT WEB, TÌM KIẾM & CRAAP",
+    "questionCount": 48
+  },
+  {
+    "id": "inf201-b03",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 3,
+    "title": "Bài 3 · EMAIL CÔNG VỤ & INBOX ZERO",
+    "questionCount": 36
+  },
+  {
+    "id": "inf201-b04",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 4,
+    "title": "Bài 4 · AN TOÀN MẠNG, MÃ ĐỘC & 2FA",
+    "questionCount": 48
+  },
+  {
+    "id": "inf201-b05",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 5,
+    "title": "Bài 5 · DEFENDER & CỨU DỮ LIỆU USB",
+    "questionCount": 24
+  },
+  {
+    "id": "inf201-b06",
+    "courseId": "inf201",
+    "chapterId": "inf201-ch1",
+    "chapterName": "INF201 · Tin học ứng dụng",
+    "order": 6,
+    "title": "Bài 6 · ĐIỆN TOÁN ĐÁM MÂY & SYNC PC-CLOUD",
+    "questionCount": 48
+  }
+]

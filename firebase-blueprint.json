@@ -1,0 +1,206 @@
+{
+  "entities": {
+    "Course": {
+      "title": "Course",
+      "description": "Exam subject metadata (TEC201, ENG201, HIS201, INF201)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-z0-9-]+$" },
+        "code": { "type": "string", "maxLength": 20 },
+        "name": { "type": "string", "maxLength": 120 },
+        "subtitle": { "type": "string", "maxLength": 240 },
+        "color": { "type": "string", "maxLength": 20 },
+        "defaultExamCount": { "type": "number" },
+        "defaultExamMinutes": { "type": "number" },
+        "published": { "type": "boolean" },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "code", "name", "published"]
+    },
+    "Lesson": {
+      "title": "Lesson",
+      "description": "Lesson or unit inside a course",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-z0-9-]+$" },
+        "courseId": { "type": "string", "maxLength": 64 },
+        "chapterId": { "type": "string", "maxLength": 64 },
+        "chapterName": { "type": "string", "maxLength": 200 },
+        "order": { "type": "number" },
+        "title": { "type": "string", "maxLength": 240 },
+        "published": { "type": "boolean" }
+      },
+      "required": ["id", "courseId", "title", "published"]
+    },
+    "Question": {
+      "title": "Question",
+      "description": "Question bank record with stable ID and verification metadata",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80, "pattern": "^[a-z0-9-]+$" },
+        "courseId": { "type": "string", "maxLength": 64 },
+        "lessonId": { "type": "string", "maxLength": 64 },
+        "type": { "type": "string", "enum": ["single", "multiple", "short"] },
+        "stem": { "type": "string", "maxLength": 4000 },
+        "options": { "type": "array" },
+        "correctOptionIds": { "type": "array" },
+        "sampleAnswer": { "type": "string", "maxLength": 4000 },
+        "explanation": { "type": "string", "maxLength": 4000 },
+        "verificationStatus": { "type": "string", "enum": ["VERIFIED", "PROBABLE", "REVIEW", "INCORRECT"] },
+        "published": { "type": "boolean" },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "courseId", "lessonId", "type", "stem", "verificationStatus", "published"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Learner account profile",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 254 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["student", "admin"] },
+        "dailyGoal": { "type": "number" },
+        "lastActiveAt": { "type": "string", "maxLength": 64 },
+        "createdAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["uid", "email", "displayName", "role", "dailyGoal"]
+    },
+    "QuestionProgress": {
+      "title": "QuestionProgress",
+      "description": "Per-user per-question study progress",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string", "maxLength": 80 },
+        "courseId": { "type": "string", "maxLength": 64 },
+        "lessonId": { "type": "string", "maxLength": 64 },
+        "attempts": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "wrongCount": { "type": "number" },
+        "lastIsCorrect": { "type": "boolean" },
+        "flaggedUncertain": { "type": "boolean" },
+        "mastered": { "type": "boolean" },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["questionId", "courseId", "attempts", "updatedAt"]
+    },
+    "WrongQuestionRecord": {
+      "title": "WrongQuestionRecord",
+      "description": "Per-user wrong question bank item with mastery flag and personal note",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string", "maxLength": 80 },
+        "courseId": { "type": "string", "maxLength": 64 },
+        "wrongCount": { "type": "number" },
+        "mastered": { "type": "boolean" },
+        "flaggedUncertain": { "type": "boolean" },
+        "note": { "type": "string", "maxLength": 2000 },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["questionId", "courseId", "wrongCount", "mastered", "updatedAt"]
+    },
+    "ExamAttempt": {
+      "title": "ExamAttempt",
+      "description": "Completed mock exam attempt",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80 },
+        "title": { "type": "string", "maxLength": 160 },
+        "mode": { "type": "string", "enum": ["single", "mixed"] },
+        "totalQuestions": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "wrongCount": { "type": "number" },
+        "skippedCount": { "type": "number" },
+        "scorePercent": { "type": "number" },
+        "durationSeconds": { "type": "number" },
+        "submittedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "title", "mode", "totalQuestions", "scorePercent", "submittedAt"]
+    },
+    "UserNote": {
+      "title": "UserNote",
+      "description": "Personal study note attached to a question or course",
+      "type": "object",
+      "properties": {
+        "noteId": { "type": "string", "maxLength": 80 },
+        "questionId": { "type": "string", "maxLength": 80 },
+        "courseId": { "type": "string", "maxLength": 64 },
+        "content": { "type": "string", "maxLength": 2000 },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["noteId", "courseId", "content", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized admin UID registry",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 254 },
+        "grantedAt": { "type": "string", "maxLength": 64 },
+        "grantedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["uid", "email"]
+    },
+    "AdminAuditLog": {
+      "title": "AdminAuditLog",
+      "description": "Immutable admin change history with before/after snapshots",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80 },
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 254 },
+        "action": { "type": "string", "maxLength": 80 },
+        "targetType": { "type": "string", "maxLength": 40 },
+        "targetId": { "type": "string", "maxLength": 120 },
+        "summary": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "actorUid", "action", "targetType", "targetId", "createdAt"]
+    },
+    "AppSettings": {
+      "title": "AppSettings",
+      "description": "Site branding, exam defaults, announcement, and maintenance mode",
+      "type": "object",
+      "properties": {
+        "siteName": { "type": "string", "maxLength": 100 },
+        "tagline": { "type": "string", "maxLength": 200 },
+        "announcement": { "type": "string", "maxLength": 500 },
+        "maintenanceMode": { "type": "boolean" },
+        "defaultDailyGoal": { "type": "number" },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["siteName", "maintenanceMode"]
+    },
+    "ImportDraft": {
+      "title": "ImportDraft",
+      "description": "Admin staged bulk import draft pending manual approval",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80 },
+        "fileName": { "type": "string", "maxLength": 200 },
+        "format": { "type": "string", "enum": ["json", "csv", "text"] },
+        "itemCount": { "type": "number" },
+        "status": { "type": "string", "enum": ["draft", "approved", "rejected"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "fileName", "format", "status", "createdBy", "createdAt"]
+    }
+  },
+  "firestore": {
+    "courses/{courseId}": { "schema": { "$ref": "#/entities/Course" }, "description": "Exam subject metadata" },
+    "lessons/{lessonId}": { "schema": { "$ref": "#/entities/Lesson" }, "description": "Lessons within courses" },
+    "questions/{questionId}": { "schema": { "$ref": "#/entities/Question" }, "description": "Question bank records" },
+    "users/{uid}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "Learner account profile" },
+    "users/{uid}/progress/{questionId}": { "schema": { "$ref": "#/entities/QuestionProgress" }, "description": "Question progress records" },
+    "users/{uid}/wrongQuestions/{questionId}": { "schema": { "$ref": "#/entities/WrongQuestionRecord" }, "description": "Wrong question bank per user" },
+    "users/{uid}/examHistory/{examId}": { "schema": { "$ref": "#/entities/ExamAttempt" }, "description": "Exam attempt history" },
+    "users/{uid}/notes/{noteId}": { "schema": { "$ref": "#/entities/UserNote" }, "description": "Personal study notes" },
+    "admins/{uid}": { "schema": { "$ref": "#/entities/AdminRecord" }, "description": "Admin authorization registry" },
+    "adminAuditLogs/{logId}": { "schema": { "$ref": "#/entities/AdminAuditLog" }, "description": "Immutable admin audit log" },
+    "appSettings/{documentId}": { "schema": { "$ref": "#/entities/AppSettings" }, "description": "Public and admin settings" },
+    "importDrafts/{draftId}": { "schema": { "$ref": "#/entities/ImportDraft" }, "description": "Admin import drafts" }
+  }
+}

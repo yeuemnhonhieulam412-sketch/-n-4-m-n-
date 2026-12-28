@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tec201",
+    "code": "TEC201",
+    "name": "Công nghệ",
+    "subtitle": "Đại cương, Vẽ kĩ thuật & Thiết kế kĩ thuật",
+    "color": "#0D9488",
+    "softBg": "#F0FDFA",
+    "defaultExamCount": 60,
+    "defaultExamMinutes": 60,
+    "lessonCount": 20,
+    "questionCount": 180,
+    "sourceFile": "01_TEC201_DAP_AN_GIAI_THICH_180_CAU.pdf",
+    "note": "3 chương · 20 bài học (Bài 1–13, 16–22; không có Bài 14–15 trong tài liệu gốc) · Bao gồm câu chọn nhiều phương án."
+  },
+  {
+    "id": "eng201",
+    "code": "ENG201",
+    "name": "Tiếng Anh",
+    "subtitle": "Từ vựng, Ngữ pháp, Bài viết & Test 1–6 (Fall 2026)",
+    "color": "#2563EB",
+    "softBg": "#EFF6FF",
+    "defaultExamCount": 30,
+    "defaultExamMinutes": 40,
+    "lessonCount": 10,
+    "questionCount": 400,
+    "sourceFile": "02_ENG201_DAP_AN_GIAI_THICH_DAY_DU.pdf",
+    "note": "Unit 1, 2, 4, 5 (mỗi Unit 40 trắc nghiệm + 15 câu viết) và Test 1–6 (mỗi Test 30 câu). Đáp án tham khảo."
+  },
+  {
+    "id": "his201",
+    "code": "HIS201",
+    "name": "Lịch sử",
+    "subtitle": "Cách mạng tư sản & Văn minh Việt Nam trước 1858",
+    "color": "#B45309",
+    "softBg": "#FFFBEB",
+    "defaultExamCount": 40,
+    "defaultExamMinutes": 60,
+    "lessonCount": 4,
+    "questionCount": 126,
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "note": "116 câu trắc nghiệm + 10 câu tự luận/trả lời ngắn. Đã tách riêng 2 câu trùng số 'Câu 32' ở Phần IV."
+  },
+  {
+    "id": "inf201",
+    "code": "INF201",
+    "name": "Tin học",
+    "subtitle": "LAN/CMD, Trình duyệt, Email, Bảo mật, Defender & Cloud",
+    "color": "#4F46E5",
+    "softBg": "#EEF2FF",
+    "defaultExamCount": 40,
+    "defaultExamMinutes": 50,
+    "lessonCount": 6,
+    "questionCount": 240,
+    "sourceFile": "04_INF201_DAP_AN_GIAI_THICH_240_CAU.pdf",
+    "note": "6 bài · 240 câu trắc nghiệm. Đã phát hiện và gắn cờ 5 câu có đáp án nguồn sai (Q80, Q105, Q109, Q221, Q222)."
+  }
+]

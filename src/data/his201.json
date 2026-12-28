@@ -1,0 +1,4736 @@
+[
+  {
+    "id": "his201-p1-q01",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 1",
+    "order": 1,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Một trong những tiền đề kinh tế dẫn đến sự bùng nổ các cuộc cách mạng tư sản là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kinh tế tư bản chủ nghĩa ra đời và phát triển trong lòng chế độ phong kiến."
+      },
+      {
+        "id": "b",
+        "text": "Kinh tế phong kiến phục hồi mạnh mẽ và mở rộng trên phạm vi thế giới."
+      },
+      {
+        "id": "c",
+        "text": "Quan hệ sản xuất phong kiến ngày càng thích ứng với sự phát triển kinh tế."
+      },
+      {
+        "id": "d",
+        "text": "Hoạt động thương mại quốc tế bị thu hẹp và nền kinh tế hàng hóa suy yếu."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Kinh tế tư bản chủ nghĩa đã xuất hiện và phát triển ngay trong lòng xã hội phong kiến. Sự phát triển ấy tạo ra lực lượng và quan hệ kinh tế mới, nhưng bị các rào cản phong kiến kìm hãm.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q02",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 2",
+    "order": 2,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao sự phát triển của kinh tế tư bản chủ nghĩa trong lòng chế độ phong kiến lại đặt ra yêu cầu phải tiến hành cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì kinh tế tư bản chủ nghĩa không còn khả năng phát triển trong lĩnh vực thương mại."
+      },
+      {
+        "id": "b",
+        "text": "Vì những rào cản của chế độ phong kiến kìm hãm sự phát triển của kinh tế tư bản chủ nghĩa."
+      },
+      {
+        "id": "c",
+        "text": "Vì giai cấp tư sản muốn khôi phục lại phương thức sản xuất phong kiến truyền thống."
+      },
+      {
+        "id": "d",
+        "text": "Vì nền kinh tế tư bản chủ nghĩa không nhận được sự ủng hộ của quần chúng nhân dân."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Chế độ phong kiến duy trì nhiều đặc quyền, chính sách và quy định cản trở sản xuất, thương mại tư bản. Cách mạng được đặt ra nhằm xóa bỏ các rào cản đó.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q03",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 3",
+    "order": 3,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Chính sách cai trị của nhà nước phong kiến ở châu Âu trước các cuộc cách mạng tư sản đã dẫn đến hệ quả nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Làm cho mâu thuẫn giữa các tầng lớp xã hội dần được giải quyết."
+      },
+      {
+        "id": "b",
+        "text": "Tạo điều kiện để giai cấp tư sản tham gia ngày càng sâu vào bộ máy nhà nước."
+      },
+      {
+        "id": "c",
+        "text": "Làm gia tăng sự bất mãn của giai cấp tư sản và các tầng lớp khác trong xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Thúc đẩy sự hình thành các thiết chế dân chủ trong chế độ quân chủ chuyên chế."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Chính sách cai trị độc đoán và đặc quyền phong kiến làm gia tăng bất mãn của giai cấp tư sản cùng nhiều tầng lớp khác, khiến mâu thuẫn xã hội ngày càng gay gắt.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q04",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 4",
+    "order": 4,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Điểm chung về tình trạng chính trị của giai cấp tư sản và đồng minh ở Anh và 13 thuộc địa Anh tại Bắc Mỹ trước cách mạng là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có tiềm lực kinh tế nhưng chưa có quyền lực chính trị tương xứng."
+      },
+      {
+        "id": "b",
+        "text": "Có quyền lực chính trị lớn nhưng bị hạn chế về hoạt động kinh tế."
+      },
+      {
+        "id": "c",
+        "text": "Nắm giữ bộ máy nhà nước nhưng không kiểm soát được quân đội."
+      },
+      {
+        "id": "d",
+        "text": "Được chính quyền trao quyền tự chủ nhưng không có quyền kinh doanh."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Ở cả Anh và 13 thuộc địa Bắc Mỹ, tư sản và đồng minh có tiềm lực kinh tế nhưng không có quyền lực chính trị tương xứng, nên muốn thay đổi trật tự hiện hành.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q05",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 5",
+    "order": 5,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao giai cấp tư sản cần xây dựng hoặc sử dụng một hệ tư tưởng mới trước khi tiến hành cách mạng?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhằm củng cố địa vị thống trị của tầng lớp quý tộc phong kiến trong xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Nhằm tập hợp quần chúng nhân dân và chống lại hệ tư tưởng phong kiến bảo thủ."
+      },
+      {
+        "id": "c",
+        "text": "Nhằm duy trì những đặc quyền chính trị và kinh tế của chế độ quân chủ chuyên chế."
+      },
+      {
+        "id": "d",
+        "text": "Nhằm hạn chế sự tham gia của quần chúng nhân dân vào các hoạt động cách mạng."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Một hệ tư tưởng mới giúp giai cấp tư sản phê phán trật tự phong kiến bảo thủ, tạo cơ sở tư tưởng và tập hợp quần chúng tham gia cách mạng.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q06",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 6",
+    "order": 6,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Trong các cuộc cách mạng tư sản diễn ra sớm ở Nê-đéc-lan và Anh, lực lượng tư sản và đồng minh đã sử dụng ngọn cờ nào để tập hợp quần chúng nhân dân?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tư tưởng dân chủ tư sản của các nhà khai sáng."
+      },
+      {
+        "id": "b",
+        "text": "Chủ nghĩa xã hội không tưởng và phong trào công nhân."
+      },
+      {
+        "id": "c",
+        "text": "Tư tưởng tự do dân chủ của giai cấp công nhân."
+      },
+      {
+        "id": "d",
+        "text": "Tôn giáo cải cách như đạo Tin Lành và Thanh giáo."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Ở Nê-đéc-lan, lực lượng cách mạng sử dụng đạo Tin Lành; ở Anh sử dụng Thanh giáo. Đây là những ngọn cờ tôn giáo cải cách để tập hợp quần chúng.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q07",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 7",
+    "order": 7,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền tảng tư tưởng của cách mạng tư sản Pháp cuối thế kỉ XVIII là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Triết học Ánh sáng với các đại diện tiêu biểu như Mông-te-xki-ơ, Vôn-te và Rút-xô."
+      },
+      {
+        "id": "b",
+        "text": "Tư tưởng cải cách tôn giáo với các đại diện tiêu biểu như Mác-tin Lu-thơ và Can-vanh."
+      },
+      {
+        "id": "c",
+        "text": "Chủ nghĩa nhân văn Phục hưng với các đại diện tiêu biểu như Đan-tê và Sếch-xpia."
+      },
+      {
+        "id": "d",
+        "text": "Tư tưởng quân chủ lập hiến với các đại diện tiêu biểu như Ô-li-vơ Crôm-oen và Gioóc- giơ Oa-sinh-tơn."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Triết học Ánh sáng với các đại diện Mông-te-xki-ơ, Vôn-te và Rút-xô là nền tảng tư tưởng dân chủ tư sản của Cách mạng Pháp cuối thế kỉ XVIII.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q08",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 8",
+    "order": 8,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Mục tiêu chung của các cuộc cách mạng tư sản là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xóa bỏ mọi hình thức sở hữu tư nhân và xây dựng xã hội không có giai cấp."
+      },
+      {
+        "id": "b",
+        "text": "Thiết lập chế độ quân chủ lập hiến và khôi phục các đặc quyền phong kiến."
+      },
+      {
+        "id": "c",
+        "text": "Xóa bỏ những rào cản kìm hãm kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển."
+      },
+      {
+        "id": "d",
+        "text": "Xây dựng nhà nước do giai cấp công nhân lãnh đạo và phát triển nền kinh tế xã hội chủ nghĩa."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Mục tiêu chung là xóa bỏ những rào cản của chế độ cũ đang kìm hãm kinh tế tư bản chủ nghĩa, qua đó mở đường cho chủ nghĩa tư bản phát triển.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q09",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 9",
+    "order": 9,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhiệm vụ dân tộc của các cuộc cách mạng tư sản ở châu Âu và Bắc Mỹ được thể hiện như thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xóa bỏ chế độ quân chủ chuyên chế và xác lập nền dân chủ tư sản."
+      },
+      {
+        "id": "b",
+        "text": "Xóa bỏ tình trạng cát cứ phong kiến, hình thành thị trường dân tộc thống nhất hoặc giải phóng dân tộc."
+      },
+      {
+        "id": "c",
+        "text": "Xóa bỏ mọi mâu thuẫn giữa giai cấp tư sản với các tầng lớp lao động trong xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Xây dựng chính quyền của giai cấp công nhân và thiết lập quan hệ sản xuất mới."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Nhiệm vụ dân tộc nhằm xóa bỏ tình trạng cát cứ, hình thành thị trường dân tộc thống nhất hoặc giải phóng dân tộc khỏi sự thống trị của chính quốc.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q10",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 10",
+    "order": 10,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây phản ánh đúng nhiệm vụ dân chủ của các cuộc cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản."
+      },
+      {
+        "id": "b",
+        "text": "Xóa bỏ ách thống trị của chính quốc, giành độc lập dân tộc."
+      },
+      {
+        "id": "c",
+        "text": "Xóa bỏ tình trạng chia cắt lãnh thổ và thống nhất thị trường dân tộc."
+      },
+      {
+        "id": "d",
+        "text": "Xóa bỏ sự phân hóa giàu nghèo và thiết lập xã hội bình đẳng tuyệt đối."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Nhiệm vụ dân chủ là xóa bỏ chế độ phong kiến chuyên chế và xác lập nền dân chủ tư sản; đây là nội dung khác với nhiệm vụ giải phóng dân tộc.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q11",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 11",
+    "order": 11,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Lực lượng nào giữ vai trò lãnh đạo trong các cuộc cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai cấp công nhân và tầng lớp nông dân."
+      },
+      {
+        "id": "b",
+        "text": "Giai cấp địa chủ và tầng lớp quý tộc phong kiến."
+      },
+      {
+        "id": "c",
+        "text": "Giai cấp tư sản và các lực lượng đồng minh của họ."
+      },
+      {
+        "id": "d",
+        "text": "Tầng lớp tăng lữ và các tổ chức tôn giáo."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Lực lượng lãnh đạo chủ yếu là giai cấp tư sản và các đồng minh của họ, như chủ nô hoặc quý tộc phong kiến tư sản hóa.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q12",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 12",
+    "order": 12,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Điểm khác biệt về lực lượng lãnh đạo giữa Cách mạng tư sản Anh và Cách mạng tư sản Pháp cuối thế kỉ XVIII là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cách mạng Anh do tư sản lãnh đạo, còn cách mạng Pháp do nông dân lãnh đạo."
+      },
+      {
+        "id": "b",
+        "text": "Cách mạng Anh do liên minh tư sản và quý tộc mới lãnh đạo, còn cách mạng Pháp do giai cấp tư sản giành độc quyền lãnh đạo."
+      },
+      {
+        "id": "c",
+        "text": "Cách mạng Anh do quý tộc phong kiến lãnh đạo, còn cách mạng Pháp do liên minh tư sản và chủ nô lãnh đạo."
+      },
+      {
+        "id": "d",
+        "text": "Cách mạng Anh do chủ nô lãnh đạo, còn cách mạng Pháp do liên minh tư sản và quý tộc mới lãnh đạo."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Ở Anh, cách mạng do liên minh tư sản và quý tộc mới lãnh đạo, trong đó quý tộc mới giữ vai trò quan trọng. Ở Pháp, giai cấp tư sản giành độc quyền lãnh đạo.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q13",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 13",
+    "order": 13,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhận định nào phản ánh đúng vai trò của quần chúng nhân dân trong các cuộc cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Là lực lượng giữ vai trò lãnh đạo và quyết định toàn bộ đường lối cách mạng."
+      },
+      {
+        "id": "b",
+        "text": "Là lực lượng tham gia chủ yếu sau khi chính quyền tư sản đã được thiết lập."
+      },
+      {
+        "id": "c",
+        "text": "Là lực lượng hỗ trợ về kinh tế nhưng không có vai trò trong đấu tranh chính trị."
+      },
+      {
+        "id": "d",
+        "text": "Là lực lượng quan trọng tạo nên động lực cách mạng, góp phần quyết định mức độ triệt để của cách mạng."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Quần chúng nhân dân là lực lượng đông đảo, tạo sức mạnh và động lực cho cách mạng; sự tham gia càng rộng rãi, liên tục thì cách mạng càng có điều kiện triệt để.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q14",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 14",
+    "order": 14,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao Cách mạng tư sản Pháp cuối thế kỉ XVIII được đánh giá là cuộc cách mạng diễn ra triệt để?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì cách mạng có sự tham gia đông đảo và liên tục của quần chúng nhân dân."
+      },
+      {
+        "id": "b",
+        "text": "Vì cách mạng được tiến hành chủ yếu bằng các biện pháp cải cách hòa bình."
+      },
+      {
+        "id": "c",
+        "text": "Vì giai cấp tư sản đã đạt được sự thỏa hiệp với toàn bộ lực lượng phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Vì cách mạng chỉ tập trung giải quyết nhiệm vụ giải phóng dân tộc."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cách mạng Pháp có sự tham gia đông đảo và liên tục của quần chúng nhân dân, góp phần thúc đẩy cách mạng đi xa hơn và giải quyết các nhiệm vụ quyết liệt hơn.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q15",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 15",
+    "order": 15,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đâu là ý nghĩa lịch sử cơ bản của thắng lợi các cuộc cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xóa bỏ hoàn toàn mọi hình thức bóc lột và bất bình đẳng trong xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Thiết lập nền chuyên chính vô sản và mở đường cho chủ nghĩa xã hội phát triển."
+      },
+      {
+        "id": "c",
+        "text": "Lật đổ nền quân chủ chuyên chế hoặc giành độc lập dân tộc, mở đường cho chủ nghĩa tư bản phát triển."
+      },
+      {
+        "id": "d",
+        "text": "Chấm dứt hoàn toàn các cuộc đấu tranh giai cấp và thiết lập nền hòa bình lâu dài trên thế giới."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Thắng lợi của các cuộc cách mạng tư sản đã lật đổ quân chủ chuyên chế hoặc giành độc lập dân tộc, từ đó mở đường cho chủ nghĩa tư bản phát triển.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q16",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 16",
+    "order": 16,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Sự phát triển của kinh tế tư bản chủ nghĩa trong lòng xã hội phong kiến có ý nghĩa như thế nào đối với cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Làm cho chế độ phong kiến trở nên vững chắc hơn."
+      },
+      {
+        "id": "b",
+        "text": "Tạo cơ sở kinh tế cho sự xuất hiện những lực lượng muốn thay đổi chế độ cũ."
+      },
+      {
+        "id": "c",
+        "text": "Xóa bỏ ngay lập tức mọi mâu thuẫn xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Làm cho các cuộc cách mạng không còn cần thiết."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Sự phát triển của kinh tế tư bản chủ nghĩa tạo ra cơ sở kinh tế và những lực lượng xã hội mới có lợi ích đối lập với các rào cản phong kiến.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q17",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 17",
+    "order": 17,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Mâu thuẫn cơ bản về kinh tế dẫn đến các cuộc cách mạng tư sản ở nhiều nước châu Âu là mâu thuẫn giữa",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nông nghiệp và công nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Thương mại và thủ công nghiệp."
+      },
+      {
+        "id": "c",
+        "text": "Quan hệ sản xuất tư bản chủ nghĩa đang phát triển với những rào cản của chế độ phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Các quốc gia tư bản với nhau về ngôn ngữ."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Mâu thuẫn cơ bản là quan hệ sản xuất tư bản chủ nghĩa đang phát triển nhưng bị các chính sách, đặc quyền và trật tự phong kiến cản trở.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q18",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 18",
+    "order": 18,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao chế độ phong kiến chuyên chế trở thành trở ngại đối với sự phát triển của chủ nghĩa tư bản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chế độ này luôn khuyến khích tự do kinh doanh."
+      },
+      {
+        "id": "b",
+        "text": "Chế độ này xóa bỏ mọi đặc quyền xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Chế độ này không có sự phân chia đẳng cấp."
+      },
+      {
+        "id": "d",
+        "text": "Các chính sách, đặc quyền và trật tự cũ cản trở sự phát triển của lực lượng sản xuất và kinh tế tư bản chủ nghĩa."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Chế độ chuyên chế duy trì các đặc quyền và trật tự cũ, hạn chế tự do sản xuất, kinh doanh và cản trở lực lượng sản xuất tư bản chủ nghĩa.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q19",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 19",
+    "order": 19,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào phản ánh đúng tiền đề chính trị của các cuộc cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mọi quốc gia đều đã thiết lập chế độ dân chủ."
+      },
+      {
+        "id": "b",
+        "text": "Chế độ chính trị cũ bộc lộ sự lạc hậu, mâu thuẫn với sự phát triển của xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Mâu thuẫn chính trị hoàn toàn biến mất."
+      },
+      {
+        "id": "d",
+        "text": "Các tầng lớp xã hội đều có quyền lực ngang nhau."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Tiền đề chính trị thể hiện ở sự lạc hậu của chế độ cũ và những mâu thuẫn giữa chính quyền phong kiến với giai cấp tư sản, các tầng lớp xã hội.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q20",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 20",
+    "order": 20,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Tư tưởng của trào lưu Triết học Ánh sáng có tác động chủ yếu nào đến cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bảo vệ tuyệt đối quyền lực của nhà vua."
+      },
+      {
+        "id": "b",
+        "text": "Khuyến khích khôi phục chế độ đẳng cấp."
+      },
+      {
+        "id": "c",
+        "text": "Phê phán trật tự phong kiến cũ, đề cao tự do và quyền của con người."
+      },
+      {
+        "id": "d",
+        "text": "Phủ nhận mọi hình thức tổ chức nhà nước."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Triết học Ánh sáng phê phán trật tự phong kiến, đề cao tự do, quyền con người và tư tưởng tiến bộ, góp phần chuẩn bị về tư tưởng cho cách mạng.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q21",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 21",
+    "order": 21,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao có thể xem sự phát triển của kinh tế hàng hóa là một tiền đề kinh tế của cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kinh tế hàng hóa làm cho xã hội không còn phân hóa."
+      },
+      {
+        "id": "b",
+        "text": "Kinh tế hàng hóa xóa bỏ hoàn toàn quan hệ tư hữu."
+      },
+      {
+        "id": "c",
+        "text": "Kinh tế hàng hóa ngăn cản thương mại phát triển."
+      },
+      {
+        "id": "d",
+        "text": "Thúc đẩy sản xuất, trao đổi và làm tăng nhu cầu xóa bỏ những rào cản của chế độ cũ."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Sản xuất và trao đổi hàng hóa phát triển làm tăng sức mạnh kinh tế của các tầng lớp tư sản, đồng thời làm rõ nhu cầu xóa bỏ rào cản của chế độ cũ.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q22",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 22",
+    "order": 22,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào thể hiện đúng sự khác nhau giữa mục tiêu và nhiệm vụ của cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mục tiêu chỉ liên quan đến chính trị, còn nhiệm vụ chỉ liên quan đến kinh tế."
+      },
+      {
+        "id": "b",
+        "text": "Mục tiêu là đích hướng tới; nhiệm vụ là những yêu cầu cơ bản cần giải quyết để đạt được mục tiêu đó."
+      },
+      {
+        "id": "c",
+        "text": "Mục tiêu và nhiệm vụ hoàn toàn không liên quan đến nhau."
+      },
+      {
+        "id": "d",
+        "text": "Mục tiêu chỉ xuất hiện sau khi cách mạng thắng lợi."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Mục tiêu là đích cuối cùng mà cách mạng hướng tới; nhiệm vụ là những vấn đề cơ bản cần giải quyết để đạt được mục tiêu ấy.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q23",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 23",
+    "order": 23,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhiệm vụ dân tộc trong cách mạng tư sản ở một quốc gia bị thực dân thống trị được thể hiện rõ nhất qua việc",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duy trì quyền cai trị của chính quốc."
+      },
+      {
+        "id": "b",
+        "text": "Mở rộng đặc quyền của quan lại."
+      },
+      {
+        "id": "c",
+        "text": "Đấu tranh giành độc lập, thoát khỏi sự thống trị của thực dân."
+      },
+      {
+        "id": "d",
+        "text": "Củng cố chế độ thuộc địa."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Ở quốc gia bị thực dân thống trị, nhiệm vụ dân tộc thể hiện trực tiếp ở cuộc đấu tranh giành độc lập và thoát khỏi ách thống trị của chính quốc.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q24",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 24",
+    "order": 24,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhiệm vụ dân tộc ở một quốc gia bị chia cắt bởi tình trạng phong kiến cát cứ có thể được thực hiện thông qua việc",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duy trì các lãnh địa riêng biệt."
+      },
+      {
+        "id": "b",
+        "text": "Tăng cường quyền lực của từng lãnh chúa."
+      },
+      {
+        "id": "c",
+        "text": "Mở rộng sự lệ thuộc vào nước ngoài."
+      },
+      {
+        "id": "d",
+        "text": "Xóa bỏ tình trạng cát cứ, tạo điều kiện hình thành thị trường dân tộc thống nhất."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Khi đất nước bị chia cắt bởi các lãnh địa phong kiến, nhiệm vụ dân tộc là xóa bỏ cát cứ, thống nhất lãnh thổ và tạo lập thị trường dân tộc.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p1-q25",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p1",
+    "lessonTitle": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceNumber": "Câu 25",
+    "order": 25,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Tại sao quần chúng nhân dân được xem là động lực quan trọng của cách mạng tư sản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quần chúng luôn nắm toàn bộ quyền lãnh đạo."
+      },
+      {
+        "id": "b",
+        "text": "Sự tham gia đông đảo của họ tạo nên sức mạnh thúc đẩy cách mạng phát triển."
+      },
+      {
+        "id": "c",
+        "text": "Quần chúng không có lợi ích trong việc thay đổi xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Quần chúng mới đưa ra mọi quyết sách chính trị."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Quần chúng tham gia đông đảo tạo nên lực lượng và sức mạnh thực tế, thúc đẩy cách mạng phát triển, gây sức ép buộc trật tự cũ thay đổi.",
+    "memoryNote": "Bài 1 · Một số vấn đề chung về cách mạng tư sản",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q01",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 1",
+    "order": 26,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Sự kiện nào đánh dấu sự mở rộng của chủ nghĩa tư bản ra ngoài châu Âu vào cuối thế kỉ XVIII?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cách mạng tư sản Pháp cuối thế kỉ XVIII giành thắng lợi."
+      },
+      {
+        "id": "b",
+        "text": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ thắng lợi."
+      },
+      {
+        "id": "c",
+        "text": "Phong trào đấu tranh giành độc lập ở khu vực Mỹ Latinh bùng nổ."
+      },
+      {
+        "id": "d",
+        "text": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu được tiến hành."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ thắng lợi cuối thế kỉ XVIII, đánh dấu chủ nghĩa tư bản mở rộng ra ngoài châu Âu.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q02",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 2",
+    "order": 27,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Cuộc cách mạng công nghiệp bắt đầu ở Anh từ thập kỉ 60 của thế kỉ XVIII có ý nghĩa như thế nào đối với chủ nghĩa tư bản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tạo ra những chuyển biến lớn về kinh tế - xã hội, khẳng định sự thắng lợi của chủ nghĩa tư bản."
+      },
+      {
+        "id": "b",
+        "text": "Xóa bỏ hoàn toàn những mâu thuẫn xã hội và thiết lập nền kinh tế phát triển đồng đều."
+      },
+      {
+        "id": "c",
+        "text": "Chấm dứt quá trình cạnh tranh giữa các nước tư bản và hạn chế sự phát triển công nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "Đánh dấu sự chuyển đổi từ chủ nghĩa tư bản độc quyền sang chủ nghĩa tư bản tự do cạnh tranh."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cách mạng công nghiệp khởi đầu ở Anh từ thập kỉ 60 thế kỉ XVIII tạo chuyển biến lớn về kinh tế - xã hội, thúc đẩy sản xuất và khẳng định ưu thế của chủ nghĩa tư bản.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q03",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 3",
+    "order": 28,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nguyên nhân chủ yếu thúc đẩy các nước tư bản tăng cường xâm lược và mở rộng thuộc địa vào cuối thế kỉ XIX – đầu thế kỉ XX là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhu cầu mở rộng lãnh thổ nhằm giải quyết tình trạng dân số gia tăng nhanh chóng."
+      },
+      {
+        "id": "b",
+        "text": "Nhu cầu truyền bá văn hóa phương Tây và thiết lập các quan hệ ngoại giao mới."
+      },
+      {
+        "id": "c",
+        "text": "Nhu cầu về nguyên liệu, nhân công, thị trường và đầu tư tư bản ở nước ngoài."
+      },
+      {
+        "id": "d",
+        "text": "Nhu cầu liên kết các quốc gia nhằm duy trì hòa bình và ổn định chính trị thế giới."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Nhu cầu nguyên liệu, nhân công, thị trường tiêu thụ và nơi đầu tư sinh lợi thúc đẩy các nước tư bản tăng cường xâm lược, mở rộng thuộc địa.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q04",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 4",
+    "order": 29,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Cuối thế kỉ XIX – đầu thế kỉ XX, chủ nghĩa tư bản chuyển sang giai đoạn phát triển nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chủ nghĩa tư bản tự do cạnh tranh."
+      },
+      {
+        "id": "b",
+        "text": "Chủ nghĩa tư bản hiện đại."
+      },
+      {
+        "id": "c",
+        "text": "Chủ nghĩa tư bản công nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "Chủ nghĩa đế quốc."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Cuối thế kỉ XIX - đầu thế kỉ XX, chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa gắn với độc quyền và mở rộng thuộc địa.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q05",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 5",
+    "order": 30,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao nước Anh được mệnh danh là “đế quốc mà Mặt Trời không bao giờ lặn”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì nước Anh có nền công nghiệp phát triển nhất và kiểm soát phần lớn hoạt động thương mại thế giới."
+      },
+      {
+        "id": "b",
+        "text": "Vì hệ thống thuộc địa của Anh trải rộng trên nhiều châu lục, có diện tích và dân số rất lớn."
+      },
+      {
+        "id": "c",
+        "text": "Vì nước Anh sở hữu lực lượng hải quân mạnh nhất và duy trì quyền kiểm soát các đại dương."
+      },
+      {
+        "id": "d",
+        "text": "Vì nước Anh thiết lập quan hệ đồng minh với hầu hết các quốc gia độc lập trên thế giới."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Anh sở hữu hệ thống thuộc địa trải rộng trên nhiều châu lục, diện tích và dân số rất lớn nên được gọi là “đế quốc mà Mặt Trời không bao giờ lặn”.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q06",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 6",
+    "order": 31,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Phong trào đấu tranh giành độc lập ở Mỹ Latinh nửa đầu thế kỉ XIX đã dẫn đến kết quả chủ yếu nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thành lập hàng loạt quốc gia tư sản mới, mở rộng phạm vi phát triển của chủ nghĩa tư bản."
+      },
+      {
+        "id": "b",
+        "text": "Xóa bỏ hoàn toàn ảnh hưởng kinh tế và chính trị của các nước phương Tây tại khu vực."
+      },
+      {
+        "id": "c",
+        "text": "Thiết lập chế độ cộng hòa xã hội chủ nghĩa tại các quốc gia giành được độc lập."
+      },
+      {
+        "id": "d",
+        "text": "Hình thành một liên bang thống nhất, có khả năng chi phối nền kinh tế thế giới."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Phong trào độc lập ở Mỹ Latinh đưa đến sự ra đời của nhiều quốc gia tư sản mới, mở rộng phạm vi phát triển của chủ nghĩa tư bản.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q07",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 7",
+    "order": 32,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Sự kiện nào đánh dấu Nhật Bản chuyển từ một nước phong kiến sang nước tư bản chủ nghĩa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cuộc cách mạng tư sản Pháp cuối thế kỉ XVIII."
+      },
+      {
+        "id": "b",
+        "text": "Cách mạng Tân Hợi năm 1911."
+      },
+      {
+        "id": "c",
+        "text": "Cuộc Duy tân Minh Trị bắt đầu năm 1868."
+      },
+      {
+        "id": "d",
+        "text": "Chiến tranh giành độc lập của 13 thuộc địa Anh."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Duy tân Minh Trị bắt đầu năm 1868, cải cách đất nước và đưa Nhật Bản phát triển theo con đường tư bản chủ nghĩa.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q08",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 8",
+    "order": 33,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Điểm khác biệt cơ bản giữa Cách mạng Tân Hợi năm 1911 và cuộc Duy tân Minh Trị năm 1868 là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cách mạng Tân Hợi lật đổ triều đại Mãn Thanh, còn Duy tân Minh Trị tiến hành cải cách đưa Nhật Bản phát triển theo con đường tư bản chủ nghĩa."
+      },
+      {
+        "id": "b",
+        "text": "Cách mạng Tân Hợi đưa Trung Quốc trở thành nước tư bản phát triển, còn Duy tân Minh Trị duy trì nguyên vẹn chế độ phong kiến Nhật Bản."
+      },
+      {
+        "id": "c",
+        "text": "Cách mạng Tân Hợi giải phóng Trung Quốc khỏi ách thống trị thực dân, còn Duy tân Minh Trị giành độc lập cho Nhật Bản."
+      },
+      {
+        "id": "d",
+        "text": "Cách mạng Tân Hợi xây dựng chế độ quân chủ lập hiến, còn Duy tân Minh Trị thiết lập nền cộng hòa tư sản."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cách mạng Tân Hợi lật đổ triều đại Mãn Thanh; Duy tân Minh Trị là quá trình cải cách từ trên xuống, thúc đẩy Nhật Bản chuyển sang con đường tư bản chủ nghĩa.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q09",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 9",
+    "order": 34,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đặc điểm nổi bật của chủ nghĩa tư bản trong thời kì tự do cạnh tranh là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Các tổ chức độc quyền chi phối toàn bộ hoạt động của nền kinh tế."
+      },
+      {
+        "id": "b",
+        "text": "Nhà nước tư sản trực tiếp kiểm soát mọi hoạt động sản xuất và kinh doanh."
+      },
+      {
+        "id": "c",
+        "text": "Các doanh nghiệp cạnh tranh tương đối tự do trên thị trường để tìm kiếm lợi nhuận."
+      },
+      {
+        "id": "d",
+        "text": "Các tập đoàn tư bản liên kết với nhau nhằm loại bỏ hoàn toàn cạnh tranh kinh tế."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Trong thời kì tự do cạnh tranh, các doanh nghiệp cạnh tranh tương đối tự do trên thị trường để tìm kiếm lợi nhuận; các tổ chức độc quyền chưa chi phối toàn bộ nền kinh tế.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q10",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 10",
+    "order": 35,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Quá trình tích tụ và tập trung tư bản diễn ra mạnh mẽ vào cuối thế kỉ XIX – đầu thế kỉ XX đã dẫn đến hệ quả nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Làm suy giảm vai trò của các doanh nghiệp lớn và thúc đẩy kinh tế hộ gia đình."
+      },
+      {
+        "id": "b",
+        "text": "Thúc đẩy sự hình thành các tổ chức độc quyền, tạo cơ sở chuyển sang giai đoạn độc quyền."
+      },
+      {
+        "id": "c",
+        "text": "Xóa bỏ sự phân hóa giữa các doanh nghiệp và thiết lập môi trường kinh doanh bình đẳng."
+      },
+      {
+        "id": "d",
+        "text": "Làm giảm sự liên kết giữa tư bản ngân hàng và tư bản công nghiệp trong nền kinh tế."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Tích tụ và tập trung tư bản làm doanh nghiệp ngày càng lớn, tạo điều kiện hình thành các tổ chức độc quyền và chuyển sang giai đoạn độc quyền.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q11",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 11",
+    "order": 36,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Các tổ chức độc quyền như cácten, xanhđica và tơrớt xuất hiện gắn liền với quá trình phát triển của chủ nghĩa tư bản ở giai đoạn nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai đoạn hình thành chủ nghĩa tư bản trong lòng chế độ phong kiến."
+      },
+      {
+        "id": "b",
+        "text": "Giai đoạn chủ nghĩa tư bản mới xác lập ở châu Âu và Bắc Mỹ."
+      },
+      {
+        "id": "c",
+        "text": "Giai đoạn chủ nghĩa tư bản mở rộng sang khu vực Mỹ Latinh."
+      },
+      {
+        "id": "d",
+        "text": "Giai đoạn chủ nghĩa tư bản chuyển từ tự do cạnh tranh sang độc quyền."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Cácten, xanhđica và tơrớt là các hình thức tổ chức độc quyền gắn với quá trình chuyển từ tự do cạnh tranh sang độc quyền.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q12",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 12",
+    "order": 37,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Chủ nghĩa tư bản hiện đại được hiểu là giai đoạn phát triển của chủ nghĩa tư bản bắt đầu từ thời điểm nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sau Chiến tranh thế giới thứ nhất đến nay."
+      },
+      {
+        "id": "b",
+        "text": "Sau Chiến tranh thế giới thứ hai đến nay."
+      },
+      {
+        "id": "c",
+        "text": "Từ cuộc cách mạng công nghiệp lần thứ nhất đến nay."
+      },
+      {
+        "id": "d",
+        "text": "Từ cuối thế kỉ XIX – đầu thế kỉ XX đến nay."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Theo tài liệu, chủ nghĩa tư bản hiện đại là giai đoạn phát triển từ sau Chiến tranh thế giới thứ hai đến nay.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q13",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 13",
+    "order": 38,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Một trong những biểu hiện tiêu biểu của chủ nghĩa tư bản hiện đại là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản."
+      },
+      {
+        "id": "b",
+        "text": "Sự thay thế hoàn toàn vai trò của nhà nước bằng quyền điều hành của các doanh nghiệp tư nhân."
+      },
+      {
+        "id": "c",
+        "text": "Sự chấm dứt cạnh tranh kinh tế và hình thành một thị trường thống nhất giữa các quốc gia tư bản."
+      },
+      {
+        "id": "d",
+        "text": "Sự chuyển đổi toàn bộ nền sản xuất công nghiệp sang mô hình kinh tế nông nghiệp truyền thống."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Một biểu hiện tiêu biểu là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q14",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 14",
+    "order": 39,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây phản ánh đúng tiềm năng của chủ nghĩa tư bản hiện đại?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có khả năng loại bỏ hoàn toàn các cuộc khủng hoảng kinh tế và tài chính trên phạm vi toàn cầu."
+      },
+      {
+        "id": "b",
+        "text": "Có khả năng giải quyết triệt để mọi mâu thuẫn xã hội và xóa bỏ tình trạng bất bình đẳng."
+      },
+      {
+        "id": "c",
+        "text": "Có ưu thế trong ứng dụng khoa học - công nghệ, kinh nghiệm quản lí và khả năng tự điều chỉnh để phát triển."
+      },
+      {
+        "id": "d",
+        "text": "Có khả năng kiểm soát toàn bộ nguồn tài nguyên và hoạt động sản xuất của các quốc gia trên thế giới."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Chủ nghĩa tư bản hiện đại có tiềm năng về khoa học - công nghệ, kinh nghiệm quản lí và khả năng tự điều chỉnh để tồn tại, phát triển.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q15",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 15",
+    "order": 40,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Một quốc gia tư bản có nền kinh tế phát triển, ứng dụng mạnh mẽ thành tựu khoa học - công nghệ nhưng vẫn xảy ra tình trạng phân hóa giàu nghèo, bất bình đẳng xã hội và khủng hoảng tài chính. Tình hình trên phản ánh điều gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Những hạn chế của chủ nghĩa tư bản trong giai đoạn tự do cạnh tranh."
+      },
+      {
+        "id": "b",
+        "text": "Những thách thức mà chủ nghĩa tư bản hiện đại đang phải đối mặt."
+      },
+      {
+        "id": "c",
+        "text": "Sự suy yếu hoàn toàn của chủ nghĩa tư bản trước những biến động kinh tế."
+      },
+      {
+        "id": "d",
+        "text": "Sự chuyển đổi từ chủ nghĩa tư bản hiện đại sang chế độ kinh tế phong kiến."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Khủng hoảng kinh tế - tài chính, bất bình đẳng và phân hóa giàu nghèo là những thách thức mà chủ nghĩa tư bản hiện đại vẫn phải đối mặt.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q16",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 16",
+    "order": 41,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao thắng lợi của các cuộc cách mạng tư sản ở châu Âu và Bắc Mỹ tạo điều kiện cho chủ nghĩa tư bản phát triển?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì đã xóa bỏ những rào cản chính trị, xã hội kìm hãm sự phát triển của kinh tế tư bản chủ nghĩa."
+      },
+      {
+        "id": "b",
+        "text": "Vì đã thiết lập được sự bình đẳng hoàn toàn về kinh tế và chính trị giữa các tầng lớp xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Vì đã chấm dứt sự cạnh tranh giữa các quốc gia và hình thành một thị trường kinh tế thống nhất toàn cầu."
+      },
+      {
+        "id": "d",
+        "text": "Vì đã giải quyết triệt để những mâu thuẫn giữa giai cấp tư sản với các tầng lớp lao động."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Thắng lợi cách mạng tư sản xóa bỏ nhiều rào cản chính trị và xã hội của chế độ cũ, tạo môi trường thuận lợi hơn cho kinh tế tư bản phát triển.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q17",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 17",
+    "order": 42,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Điểm chung giữa phong trào đấu tranh giành độc lập ở Mỹ Latinh nửa đầu thế kỉ XIX và Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Đều diễn ra nhằm chống lại ách thống trị của thực dân, góp phần mở rộng phạm vi chủ nghĩa tư bản."
+      },
+      {
+        "id": "b",
+        "text": "Đều được tiến hành dưới sự lãnh đạo trực tiếp của giai cấp công nhân và tầng lớp nông dân."
+      },
+      {
+        "id": "c",
+        "text": "Đều dẫn đến sự ra đời của các quốc gia theo mô hình quân chủ lập hiến ở châu Mỹ."
+      },
+      {
+        "id": "d",
+        "text": "Đều diễn ra trong bối cảnh các nước tư bản đã chuyển sang giai đoạn chủ nghĩa đế quốc."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cả hai đều là các cuộc đấu tranh chống ách thống trị của chính quốc, giành độc lập và góp phần mở rộng phạm vi chủ nghĩa tư bản ở châu Mỹ.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q18",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 18",
+    "order": 43,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Sự kiện nào sau đây thể hiện rõ nhất chủ nghĩa tư bản đã mở rộng phạm vi ảnh hưởng sang châu Á trong thế kỉ XIX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự thắng lợi của Cách mạng tư sản Anh vào giữa thế kỉ XVII."
+      },
+      {
+        "id": "b",
+        "text": "Sự thành lập các quốc gia độc lập ở Mỹ Latinh nửa đầu thế kỉ XIX."
+      },
+      {
+        "id": "c",
+        "text": "Cuộc Duy tân Minh Trị ở Nhật Bản bắt đầu từ năm 1868."
+      },
+      {
+        "id": "d",
+        "text": "Sự ra đời của các tổ chức độc quyền ở Mỹ và Đức cuối thế kỉ XIX."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Duy tân Minh Trị năm 1868 ở Nhật Bản thể hiện chủ nghĩa tư bản mở rộng ảnh hưởng và xác lập ở châu Á.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q19",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 19",
+    "order": 44,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhận định nào phản ánh đúng mối quan hệ giữa cách mạng công nghiệp và sự xác lập chủ nghĩa tư bản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cách mạng công nghiệp tạo ra cơ sở kinh tế mới, thúc đẩy sự phát triển và khẳng định ưu thế của chủ nghĩa tư bản."
+      },
+      {
+        "id": "b",
+        "text": "Cách mạng công nghiệp làm suy yếu nền sản xuất tư bản chủ nghĩa, tạo điều kiện phục hồi kinh tế phong kiến."
+      },
+      {
+        "id": "c",
+        "text": "Cách mạng công nghiệp chủ yếu làm thay đổi lĩnh vực quân sự, không tác động đáng kể đến cơ cấu kinh tế - xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Cách mạng công nghiệp diễn ra sau khi chủ nghĩa tư bản đã chuyển sang giai đoạn độc quyền và hoàn thành mở rộng thuộc địa."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cách mạng công nghiệp tạo cơ sở vật chất và năng lực sản xuất mới, làm tăng năng suất, thúc đẩy sự phát triển và khẳng định ưu thế của chủ nghĩa tư bản.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q20",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 20",
+    "order": 45,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Việc các nước đế quốc thiết lập hệ thống thuộc địa rộng lớn ở châu Á, châu Phi và Mỹ Latinh cuối thế kỉ XIX – đầu thế kỉ XX phản ánh điều gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự phát triển đồng đều về kinh tế và chính trị giữa các quốc gia trên thế giới."
+      },
+      {
+        "id": "b",
+        "text": "Sự mở rộng của chủ nghĩa tư bản gắn liền với quá trình xâm lược và áp đặt sự thống trị ở nhiều khu vực."
+      },
+      {
+        "id": "c",
+        "text": "Sự chấm dứt cạnh tranh giữa các nước tư bản trong việc tìm kiếm thị trường và nguồn nguyên liệu."
+      },
+      {
+        "id": "d",
+        "text": "Sự suy giảm nhu cầu đầu tư tư bản ra nước ngoài của các nước công nghiệp phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Hệ thống thuộc địa phản ánh quá trình mở rộng của chủ nghĩa tư bản thông qua xâm lược, khai thác nguồn lực và áp đặt thống trị ở nhiều khu vực.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q21",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 21",
+    "order": 46,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Tại sao sự phát triển của chủ nghĩa tư bản cuối thế kỉ XIX – đầu thế kỉ XX lại thúc đẩy các nước tư bản đẩy mạnh xâm lược thuộc địa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì các nước tư bản cần mở rộng lãnh thổ để giải quyết những tranh chấp biên giới trong nước."
+      },
+      {
+        "id": "b",
+        "text": "Vì các nước tư bản cần tìm kiếm thị trường, nguồn nguyên liệu, nhân công và địa bàn đầu tư sinh lợi."
+      },
+      {
+        "id": "c",
+        "text": "Vì các nước tư bản muốn khôi phục quan hệ sản xuất phong kiến tại những khu vực kém phát triển."
+      },
+      {
+        "id": "d",
+        "text": "Vì các nước tư bản cần hạn chế hoạt động sản xuất công nghiệp và chuyển sang phát triển nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Các nước tư bản cần nguyên liệu, lao động, thị trường tiêu thụ và địa bàn đầu tư sinh lợi nên đẩy mạnh xâm lược thuộc địa.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q22",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 22",
+    "order": 47,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Điểm khác biệt cơ bản giữa chủ nghĩa tư bản tự do cạnh tranh và chủ nghĩa tư bản độc quyền là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chủ nghĩa tư bản tự do cạnh tranh không có hoạt động trao đổi hàng hóa, còn chủ nghĩa tư bản độc quyền có hoạt động này."
+      },
+      {
+        "id": "b",
+        "text": "Chủ nghĩa tư bản tự do cạnh tranh do nhà nước trực tiếp điều hành, còn chủ nghĩa tư bản độc quyền do tư nhân quản lí."
+      },
+      {
+        "id": "c",
+        "text": "Chủ nghĩa tư bản tự do cạnh tranh có sự cạnh tranh tương đối tự do, còn chủ nghĩa tư bản độc quyền có các tổ chức độc quyền chi phối nền kinh tế."
+      },
+      {
+        "id": "d",
+        "text": "Chủ nghĩa tư bản tự do cạnh tranh chỉ tồn tại trong nông nghiệp, còn chủ nghĩa tư bản độc quyền chỉ tồn tại trong công nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Tự do cạnh tranh có nhiều doanh nghiệp cạnh tranh tương đối tự do; ở giai đoạn độc quyền, các tổ chức độc quyền tập trung sức mạnh và chi phối nền kinh tế.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q23",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 23",
+    "order": 48,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Cho các dữ kiện sau: 1. Quá trình tích tụ và tập trung tư bản diễn ra mạnh mẽ. 2. Các tổ chức độc quyền được hình thành dưới nhiều hình thức. 3. Các tổ chức độc quyền chi phối sự phát triển của nền kinh tế. Trình tự nào phản ánh đúng quá trình chuyển biến của chủ nghĩa tư bản cuối thế kỉ XIX – đầu thế kỉ XX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 → 2 → 3."
+      },
+      {
+        "id": "b",
+        "text": "2 → 1 → 3."
+      },
+      {
+        "id": "c",
+        "text": "3 → 2 → 1."
+      },
+      {
+        "id": "d",
+        "text": "1 → 3 → 2."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Trình tự đúng là: tích tụ và tập trung tư bản tăng mạnh → tổ chức độc quyền hình thành → các tổ chức đó chi phối nền kinh tế.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q24",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 24",
+    "order": 49,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Một nhà sử học nhận định: “Sự ra đời của các tổ chức độc quyền là kết quả của quá trình phát triển lâu dài của nền sản xuất tư bản chủ nghĩa”. Nhận định trên đề cập trực tiếp đến yếu tố nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự mở rộng của phong trào đấu tranh giành độc lập dân tộc tại các thuộc địa."
+      },
+      {
+        "id": "b",
+        "text": "Sự phát triển của nền kinh tế tư bản chủ nghĩa và quá trình tập trung tư bản."
+      },
+      {
+        "id": "c",
+        "text": "Sự suy yếu của các quốc gia phong kiến trước những biến động chính trị."
+      },
+      {
+        "id": "d",
+        "text": "Sự hình thành các liên minh quân sự giữa những nước công nghiệp phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Nhận định nói trực tiếp đến sự phát triển của nền kinh tế tư bản và quá trình tích tụ, tập trung tư bản dẫn tới độc quyền.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q25",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 25",
+    "order": 50,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào phản ánh đúng sự khác biệt về hình thức tổ chức độc quyền giữa các nước tư bản cuối thế kỉ XIX – đầu thế kỉ XX?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cácten và xanhđica phổ biến ở Đức, Pháp; tơrớt xuất hiện ở Mỹ."
+      },
+      {
+        "id": "b",
+        "text": "Cácten và tơrớt phổ biến ở Đức, Pháp; xanhđica xuất hiện ở Mỹ."
+      },
+      {
+        "id": "c",
+        "text": "Xanhđica và tơrớt phổ biến ở Đức, Pháp; cácten xuất hiện ở Mỹ."
+      },
+      {
+        "id": "d",
+        "text": "Cácten phổ biến ở Mỹ; xanhđica và tơrớt chỉ xuất hiện ở Đức."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Theo tài liệu, cácten và xanhđica phổ biến ở Đức, Pháp; tơrớt là hình thức nổi bật ở Mỹ.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q26",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 26",
+    "order": 51,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đặc điểm nào cho thấy chủ nghĩa tư bản hiện đại có sự khác biệt so với giai đoạn chủ nghĩa tư bản trước Chiến tranh thế giới thứ hai?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nền kinh tế không còn chịu tác động của quy luật cạnh tranh và hoạt động của thị trường."
+      },
+      {
+        "id": "b",
+        "text": "Nhà nước tư sản không còn tham gia vào quá trình điều tiết và quản lí nền kinh tế."
+      },
+      {
+        "id": "c",
+        "text": "Sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản."
+      },
+      {
+        "id": "d",
+        "text": "Các thành tựu khoa học - công nghệ không còn giữ vai trò quan trọng đối với sự phát triển sản xuất."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Chủ nghĩa tư bản hiện đại có sự phối hợp giữa sức mạnh kinh tế của độc quyền tư nhân và sức mạnh chính trị, điều tiết của nhà nước tư sản.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q27",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 27",
+    "order": 52,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Một quốc gia tư bản đầu tư mạnh vào trí tuệ nhân tạo, tự động hóa và công nghệ số nhằm nâng cao năng suất lao động, phát triển các ngành kinh tế mới. Điều này phản ánh tiềm năng nào của chủ nghĩa tư bản hiện đại?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Khả năng khai thác và vận dụng thành tựu khoa học - công nghệ vào phát triển kinh tế."
+      },
+      {
+        "id": "b",
+        "text": "Khả năng loại bỏ hoàn toàn những tác động tiêu cực của quá trình toàn cầu hóa."
+      },
+      {
+        "id": "c",
+        "text": "Khả năng giải quyết triệt để sự phân hóa giàu nghèo trong xã hội hiện đại."
+      },
+      {
+        "id": "d",
+        "text": "Khả năng chấm dứt sự cạnh tranh và thiết lập sự bình đẳng giữa các nền kinh tế."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Đầu tư vào AI, tự động hóa và công nghệ số thể hiện khả năng vận dụng thành tựu khoa học - công nghệ để tăng năng suất và phát triển ngành mới.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q28",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 28",
+    "order": 53,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Việc các nước tư bản phát triển trở thành những trung tâm kinh tế, tài chính và khoa học - công nghệ của thế giới phản ánh điều gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chủ nghĩa tư bản đã giải quyết được mọi mâu thuẫn trong quá trình phát triển kinh tế - xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Chủ nghĩa tư bản hiện đại vẫn có tiềm năng lớn về kinh tế, khoa học - công nghệ và năng lực quản lí."
+      },
+      {
+        "id": "c",
+        "text": "Chủ nghĩa tư bản đã loại bỏ hoàn toàn sự phụ thuộc của nền kinh tế vào thị trường thế giới."
+      },
+      {
+        "id": "d",
+        "text": "Chủ nghĩa tư bản hiện đại không còn chịu ảnh hưởng của các cuộc khủng hoảng kinh tế và tài chính."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Các trung tâm kinh tế, tài chính và công nghệ cho thấy tiềm năng về nguồn lực, công nghệ và năng lực quản lí của chủ nghĩa tư bản hiện đại.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q29",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 29",
+    "order": 54,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Vì sao sự phát triển mạnh mẽ của khoa học - công nghệ không đồng nghĩa với việc chủ nghĩa tư bản hiện đại có thể giải quyết triệt để các vấn đề xã hội?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì khoa học - công nghệ chỉ tác động đến sản xuất công nghiệp, không liên quan đến đời sống xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Vì các nước tư bản không có khả năng ứng dụng thành tựu khoa học - công nghệ vào quản lí kinh tế."
+      },
+      {
+        "id": "c",
+        "text": "Vì những mâu thuẫn về lợi ích, tình trạng bất bình đẳng và phân hóa giàu nghèo vẫn tiếp tục tồn tại."
+      },
+      {
+        "id": "d",
+        "text": "Vì sự phát triển khoa học - công nghệ luôn làm suy giảm năng suất lao động và chất lượng cuộc sống."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Khoa học - công nghệ thúc đẩy sản xuất nhưng không tự xóa bỏ các mâu thuẫn về lợi ích, bất bình đẳng và khoảng cách giàu nghèo.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p2-q30",
+    "courseId": "his201",
+    "chapterId": "his201-ch1",
+    "lessonId": "his201-p2",
+    "lessonTitle": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceNumber": "Câu 30",
+    "order": 55,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhận định nào thể hiện đầy đủ nhất tính hai mặt trong sự phát triển của chủ nghĩa tư bản hiện đại?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có tiềm năng phát triển về kinh tế và công nghệ nhưng vẫn phải đối mặt với những khủng hoảng và mâu thuẫn xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Có ưu thế về kinh tế nhưng không còn khả năng điều chỉnh trước những biến động của tình hình thế giới."
+      },
+      {
+        "id": "c",
+        "text": "Có khả năng phát triển khoa học - công nghệ nhưng không còn vai trò trong nền kinh tế toàn cầu."
+      },
+      {
+        "id": "d",
+        "text": "Có khả năng mở rộng thị trường nhưng đã giải quyết được tình trạng bất bình đẳng giữa các tầng lớp xã hội."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Chủ nghĩa tư bản hiện đại vừa có tiềm năng về kinh tế, công nghệ, quản lí, vừa tồn tại những khủng hoảng và mâu thuẫn xã hội chưa được giải quyết triệt để.",
+    "memoryNote": "Bài 2 · Sự xác lập và phát triển của CNTB",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q01",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 1",
+    "order": 56,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền văn minh Văn Lang – Âu Lạc còn được gọi là văn minh",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sông Hồng."
+      },
+      {
+        "id": "b",
+        "text": "Phù Nam."
+      },
+      {
+        "id": "c",
+        "text": "Sa Huỳnh."
+      },
+      {
+        "id": "d",
+        "text": "Trống đồng."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Văn minh Văn Lang - Âu Lạc còn được gọi là văn minh sông Hồng, gắn với khu vực lưu vực sông Hồng và các dòng sông lớn ở Bắc Bộ, Bắc Trung Bộ.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q02",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 2",
+    "order": 57,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Địa bàn cư trú chủ yếu của cư dân Việt cổ thuộc khu vực nào trên lãnh thổ Việt Nam ngày nay?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Khu vực Bắc bộ và Bắc Trung bộ."
+      },
+      {
+        "id": "b",
+        "text": "Khu vực Trung bộ ngày nay."
+      },
+      {
+        "id": "c",
+        "text": "Khu vực Nam bộ ngày nay."
+      },
+      {
+        "id": "d",
+        "text": "Cư trú rải rác trên toàn lãnh thổ Việt Nam."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Theo tài liệu, cư dân Việt cổ tập trung chủ yếu ở Bắc Bộ và Bắc Trung Bộ, trên lưu vực các sông Hồng, Mã, Cả.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q03",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 3",
+    "order": 58,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Văn minh Văn Lang - Âu Lạc có cội nguồn từ nền văn hóa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Văn hóa Phùng Nguyên."
+      },
+      {
+        "id": "b",
+        "text": "Văn hóa Óc Eo."
+      },
+      {
+        "id": "c",
+        "text": "Văn hóa Sa Huỳnh."
+      },
+      {
+        "id": "d",
+        "text": "Văn hóa Hòa Bình."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Văn minh Văn Lang - Âu Lạc có cội nguồn từ văn hóa Phùng Nguyên và phát triển qua văn hóa Đông Sơn.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q04",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 4",
+    "order": 59,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Bộ máy nhà nước Văn Lang - Âu Lạc được tổ chức theo 3 cấp từ trên xuống đứng đầu lần lượt là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vua –Quan văn, quan võ – Lạc dân."
+      },
+      {
+        "id": "b",
+        "text": "Vua – Lạc hầu, Lạc tướng – Tù trưởng."
+      },
+      {
+        "id": "c",
+        "text": "Vua – Qúy tộc, vương hầu – Bồ chính."
+      },
+      {
+        "id": "d",
+        "text": "Vua – Lạc hầu, Lạc tướng – Bồ chính."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Ba cấp tổ chức được nêu trong tài liệu là Vua - Lạc hầu, Lạc tướng - Bồ chính. Đây là bộ máy nhà nước còn sơ khai.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q05",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 5",
+    "order": 60,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hiện vật nào sau đây tiêu biểu cho trình độ chế tác của cư dân Văn Lang – Âu Lạc?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trống đồng Đông Sơn."
+      },
+      {
+        "id": "b",
+        "text": "Tiền đồng Óc Eo."
+      },
+      {
+        "id": "c",
+        "text": "Phù điêu Khương Mỹ."
+      },
+      {
+        "id": "d",
+        "text": "Tượng phật Đồng Dương."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Trống đồng Đông Sơn là hiện vật tiêu biểu, thể hiện trình độ đúc đồng, chế tác và nghệ thuật cao của cư dân Văn Lang - Âu Lạc.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q06",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 6",
+    "order": 61,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Địa bàn cư trú chủ yếu của cư dân Chăm-pa cổ thuộc khu vực nào trên lãnh thổ Việt Nam ngày nay?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bắc bộ và Bắc Trung bộ."
+      },
+      {
+        "id": "b",
+        "text": "Trung và Nam Trung bộ."
+      },
+      {
+        "id": "c",
+        "text": "Khu vực Nam bộ."
+      },
+      {
+        "id": "d",
+        "text": "Cư trú rải rác trên khắp cả nước."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Cư dân Chăm-pa cổ cư trú chủ yếu ở khu vực Trung Bộ và Nam Trung Bộ, dọc dải duyên hải miền Trung.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q07",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 7",
+    "order": 62,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền văn minh Chămpa được phát triển dựa trên nền văn hóa",
+    "options": [
+      {
+        "id": "a",
+        "text": "văn hóa Đồng Nai."
+      },
+      {
+        "id": "b",
+        "text": "văn hóa Đông Sơn."
+      },
+      {
+        "id": "c",
+        "text": "văn hóa Sa Huỳnh."
+      },
+      {
+        "id": "d",
+        "text": "văn hóa Óc Eo."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Văn minh Chăm-pa hình thành và phát triển trên nền tảng văn hóa Sa Huỳnh, đồng thời tiếp thu có chọn lọc ảnh hưởng từ Ấn Độ.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q08",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 8",
+    "order": 63,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hoạt động kinh tế chính của cư dân Chăm-pa là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phát triển thương nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Nông nghiệp lúa nước."
+      },
+      {
+        "id": "c",
+        "text": "Săn bắn, hái lượm."
+      },
+      {
+        "id": "d",
+        "text": "Trồng trọt, chăn nuôi."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Tài liệu nhấn mạnh trồng lúa nước là hoạt động kinh tế chính, bên cạnh chăn nuôi, thủ công nghiệp và buôn bán đường biển.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q09",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 9",
+    "order": 64,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Trước khi tiếp nhận nền văn hóa từ bên ngoài, cư dân Chăm-pa có nền văn hóa bản địa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Các lễ hội truyền thống theo nghi thức Hồi giáo."
+      },
+      {
+        "id": "b",
+        "text": "Tính ngưỡng thờ cúng tổ tiên, thờ vạn vật."
+      },
+      {
+        "id": "c",
+        "text": "Nghệ thuật xây dựng các khu đền, tháp."
+      },
+      {
+        "id": "d",
+        "text": "Phát triển kinh tế nông nghiệp lúa nước."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Trước ảnh hưởng bên ngoài, cư dân Chăm-pa có tín ngưỡng bản địa như thờ cúng tổ tiên và thờ vạn vật; các tôn giáo Ấn Độ du nhập về sau.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q10",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 10",
+    "order": 65,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền văn minh Phù Nam được phát triển dựa trên nền văn hóa",
+    "options": [
+      {
+        "id": "a",
+        "text": "Đồng Đậu, Gò Mun."
+      },
+      {
+        "id": "b",
+        "text": "Sa Huỳnh."
+      },
+      {
+        "id": "c",
+        "text": "Đông Sơn."
+      },
+      {
+        "id": "d",
+        "text": "Óc Eo."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Văn minh Phù Nam phát triển trên cơ sở văn hóa Óc Eo, đặc biệt ở khu vực Nam Bộ và hạ lưu sông Mê Công.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q11",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 11",
+    "order": 66,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hoạt động kinh tế chủ yếu của cư dân cổ Phù Nam là",
+    "options": [
+      {
+        "id": "a",
+        "text": "nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "buôn bán."
+      },
+      {
+        "id": "c",
+        "text": "thủ công nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "chăn nuôi, trồng trọt."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Phù Nam nổi bật với hoạt động buôn bán; cảng Óc Eo là trung tâm thương mại, có thương nhân nhiều nơi đến trao đổi hàng hóa.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q12",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 12",
+    "order": 67,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Địa bàn cư trú chủ yếu của cư dân Phù Nam thuộc khu vực nào trên đất nước Việt Nam ngày nay?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bắc bộ và Bắc Trung bộ."
+      },
+      {
+        "id": "b",
+        "text": "Khu vực Nam bộ."
+      },
+      {
+        "id": "c",
+        "text": "Đồng bằng Sông Hồng."
+      },
+      {
+        "id": "d",
+        "text": "Trung bộ và Nam bộ."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Địa bàn cư trú chủ yếu của cư dân Phù Nam là Nam Bộ Việt Nam ngày nay, thuộc vùng hạ lưu sông Mê Công.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q13",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 13",
+    "order": 68,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đặc điểm chung của các nền văn minh cổ trên đất nước Việt Nam là",
+    "options": [
+      {
+        "id": "a",
+        "text": "hình thành bên lưu vực của các con sông lớn."
+      },
+      {
+        "id": "b",
+        "text": "có sự giao thoa giữa văn hóa bản địa và bên ngoài."
+      },
+      {
+        "id": "c",
+        "text": "chịu ảnh hưởng từ nền văn hóa Trung Hoa."
+      },
+      {
+        "id": "d",
+        "text": "lấy phát triển thương nghiệp làm kinh tế chính."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Điểm chung được hướng tới là các nền văn minh cổ gắn với điều kiện sông nước và các lưu vực sông, tạo thuận lợi cho cư trú, canh tác, giao thông và trao đổi.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q14",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 14",
+    "order": 69,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Ý nào sau đây thể hiện đúng đặc điểm của nền văn minh Chămpa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chỉ tiếp thu những thành tựu của nền văn minh Ấn Độ."
+      },
+      {
+        "id": "b",
+        "text": "Có sự giao thoa giữa văn minh Trung Hoa và Ấn Độ."
+      },
+      {
+        "id": "c",
+        "text": "Kết hợp giữa văn hóa bản địa với văn hóa Ấn Độ."
+      },
+      {
+        "id": "d",
+        "text": "Kết hợp giữa văn hóa Đại Việt với văn hóa Phù Nam."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Chăm-pa kết hợp nền tảng văn hóa bản địa với ảnh hưởng Ấn Độ về chữ viết, tôn giáo, tổ chức nhà nước, kiến trúc và điêu khắc.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q15",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 15",
+    "order": 70,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là cơ sở hình thành của nhà nước Văn Lang-Âu Lạc?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Điều kiện tự nhiên thuận lợi cho phát triển kinh tế nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Chịu ảnh hưởng từ các nền văn minh bên ngoài: Ấn Độ, Trung Hoa."
+      },
+      {
+        "id": "c",
+        "text": "Sự tan rã của công xã nguyên thủy dẫn đến sự phân hóa xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Xuất phát từ nhu cầu đoàn kết phát triển kinh tế, chống ngoại xâm."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Văn Lang - Âu Lạc hình thành chủ yếu từ điều kiện tự nhiên, văn hóa bản địa và nhu cầu xã hội; ảnh hưởng Ấn Độ, Trung Hoa không phải cơ sở hình thành được nêu cho nhà nước này.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-e16",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 16 (Tự luận)",
+    "order": 71,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Người đứng đầu nhà nước Văn Lang là ai , kinh đô được đóng ở đâu ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Người đứng đầu nhà nước Văn Lang là Hùng Vương. Kinh đô đặt tại Phong Châu, thuộc tỉnh Phú Thọ ngày nay. Nhà nước Văn Lang có tổ chức còn sơ khai, đứng đầu là vua; dưới vua có Lạc hầu, Lạc tướng và ở địa phương có các Bồ chính.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-e17",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 17 (Tự luận)",
+    "order": 72,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Người đứng đầu nhà nước Âu Lạc là ai , kinh đô được đóng ở đâu ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Người đứng đầu nhà nước Âu Lạc là An Dương Vương. Kinh đô đặt tại Cổ Loa, thuộc khu vực Đông Anh, Hà Nội ngày nay. Âu Lạc kế thừa cơ sở của Văn Lang và có thành Cổ Loa là công trình quân sự quan trọng.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-e18",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 18 (Tự luận)",
+    "order": 73,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Điểm giống và khác nhau của các nền văn minh cổ trên đất nước Việt Nam là gì ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Giống nhau: Cả ba nền văn minh đều hình thành trên cơ sở văn hóa bản địa, gắn với điều kiện tự nhiên và hoạt động sản xuất; đều có nhà nước, đời sống kinh tế, vật chất và tinh thần riêng; đồng thời có giao lưu, tiếp xúc với các nền văn hóa bên ngoài. Khác nhau: Văn Lang - Âu Lạc hình thành ở Bắc Bộ và Bắc Trung Bộ, có cội nguồn Phùng Nguyên - Đông Sơn, nổi bật với nông nghiệp lúa nước và đúc đồng. Chăm-pa hình thành ở miền Trung, trên nền văn hóa Sa Huỳnh, chịu ảnh hưởng Ấn Độ, nổi bật với thương mại biển, chữ viết và kiến trúc tháp. Phù Nam hình thành ở Nam Bộ, trên nền văn hóa tiền Óc Eo/Oc Eo, có thế mạnh về thương mại đường thủy và cảng thị Óc Eo.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-e19",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 19 (Tự luận)",
+    "order": 74,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Những điểm thuận lợi của nền văn minh Văn Lang – Âu Lạc khi hình thành trên lưu vực các dòng sông là gì ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Các lưu vực sông cung cấp nguồn nước ngọt, phù sa và đất đai màu mỡ, thuận lợi cho trồng lúa nước và định cư lâu dài. Sông ngòi còn tạo điều kiện phát triển đánh bắt thủy sản, giao thông bằng thuyền bè và trao đổi hàng hóa. Cư dân phải liên kết để trị thủy, làm thủy lợi, khai hoang và bảo vệ mùa màng; nhu cầu hợp tác đó góp phần thúc đẩy liên kết cộng đồng và hình thành nhà nước.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-e20",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 20 (Tự luận)",
+    "order": 75,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Văn minh Chăm pa được hình thành trên cơ sở nào ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Văn minh Chăm-pa hình thành trên ba cơ sở chính. Về tự nhiên, cư dân sinh sống ở miền Trung và một phần Trường Sơn, có đường bờ biển dài, thuận lợi cho nông nghiệp và giao thương biển. Về xã hội, nền tảng là văn hóa Sa Huỳnh và các cộng đồng làng/liên minh làng do thủ lĩnh đứng đầu. Về văn hóa, cư dân tiếp xúc với Ấn Độ qua thương nhân, tiếp thu có chọn lọc chữ viết, tôn giáo, mô hình nhà nước, pháp luật, kiến trúc và điêu khắc, đồng thời vẫn duy trì bản sắc bản địa.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q21",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 21",
+    "order": 76,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hoạt động kinh tế chính của cư dân Chăm-pa là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phát triển thương nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Nông nghiệp lúa nước."
+      },
+      {
+        "id": "c",
+        "text": "Săn bắn, hái lượm."
+      },
+      {
+        "id": "d",
+        "text": "Trồng trọt, chăn nuôi."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Tài liệu xác định hoạt động kinh tế chính của Chăm-pa là trồng lúa nước; ngoài ra còn có chăn nuôi, thủ công nghiệp và buôn bán đường biển.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q22",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 22",
+    "order": 77,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Trước khi tiếp nhận nền văn hóa từ bên ngoài, cư dân Chăm-pa có nền văn hóa bản địa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Các lễ hội truyền thống theo nghi thức Hồi giáo."
+      },
+      {
+        "id": "b",
+        "text": "Tính ngưỡng thờ cúng tổ tiên, thờ vạn vật."
+      },
+      {
+        "id": "c",
+        "text": "Nghệ thuật xây dựng các khu đền, tháp."
+      },
+      {
+        "id": "d",
+        "text": "Phát triển kinh tế nông nghiệp lúa nước."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Tín ngưỡng thờ cúng tổ tiên, thờ vạn vật thuộc nền văn hóa bản địa; Hồi giáo và các tôn giáo bên ngoài được tiếp nhận về sau.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q23",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 23",
+    "order": 78,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền văn minh Phù Nam được phát triển dựa trên nền văn hóa",
+    "options": [
+      {
+        "id": "a",
+        "text": "Đồng Đậu, Gò Mun."
+      },
+      {
+        "id": "b",
+        "text": "Sa Huỳnh."
+      },
+      {
+        "id": "c",
+        "text": "Đông Sơn."
+      },
+      {
+        "id": "d",
+        "text": "Óc Eo."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Văn minh Phù Nam phát triển dựa trên văn hóa Óc Eo.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q24",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 24",
+    "order": 79,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hoạt động kinh tế chủ yếu của cư dân cổ Phù Nam là",
+    "options": [
+      {
+        "id": "a",
+        "text": "nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "buôn bán."
+      },
+      {
+        "id": "c",
+        "text": "thủ công nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "chăn nuôi, trồng trọt."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Phù Nam là trung tâm thương mại, cảng Óc Eo thu hút thương nhân nhiều nước đến trao đổi, nên buôn bán giữ vai trò nổi bật.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q25",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 25",
+    "order": 80,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Địa bàn cư trú chủ yếu của cư dân Phù Nam thuộc khu vực nào trên đất nước Việt Nam ngày nay?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bắc bộ và Bắc Trung bộ."
+      },
+      {
+        "id": "b",
+        "text": "Khu vực Nam bộ."
+      },
+      {
+        "id": "c",
+        "text": "Đồng bằng Sông Hồng."
+      },
+      {
+        "id": "d",
+        "text": "Trung bộ và Nam bộ."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Cư dân Phù Nam sinh sống chủ yếu ở Nam Bộ, vùng hạ lưu sông Mê Công.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q26",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 26",
+    "order": 81,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đặc điểm chung của các nền văn minh cổ trên đất nước Việt Nam là",
+    "options": [
+      {
+        "id": "a",
+        "text": "hình thành bên lưu vực của các con sông lớn."
+      },
+      {
+        "id": "b",
+        "text": "có sự giao thoa giữa văn hóa bản địa và bên ngoài."
+      },
+      {
+        "id": "c",
+        "text": "chịu ảnh hưởng từ nền văn hóa Trung Hoa."
+      },
+      {
+        "id": "d",
+        "text": "lấy phát triển thương nghiệp làm kinh tế chính."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Các nền văn minh cổ đều gắn với môi trường sông nước, lưu vực sông và đồng bằng, thuận lợi cho cư trú và phát triển sản xuất.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q27",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 27",
+    "order": 82,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Ý nào sau đây thể hiện đúng đặc điểm của nền văn minh Chămpa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chỉ tiếp thu những thành tựu của nền văn minh Ấn Độ."
+      },
+      {
+        "id": "b",
+        "text": "Có sự giao thoa giữa văn minh Trung Hoa và Ấn Độ."
+      },
+      {
+        "id": "c",
+        "text": "Kết hợp giữa văn hóa bản địa với văn hóa Ấn Độ."
+      },
+      {
+        "id": "d",
+        "text": "Kết hợp giữa văn hóa Đại Việt với văn hóa Phù Nam."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Đặc điểm Chăm-pa là sự kết hợp văn hóa bản địa với ảnh hưởng Ấn Độ, không phải chỉ sao chép hoàn toàn văn minh bên ngoài.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q28",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 28",
+    "order": 83,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là cơ sở hình thành của nhà nước Văn Lang-Âu Lạc?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Điều kiện tự nhiên thuận lợi cho phát triển kinh tế nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Chịu ảnh hưởng từ các nền văn minh bên ngoài: Ấn Độ, Trung Hoa."
+      },
+      {
+        "id": "c",
+        "text": "Sự tan rã của công xã nguyên thủy dẫn đến sự phân hóa xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Xuất phát từ nhu cầu đoàn kết phát triển kinh tế, chống ngoại xâm."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Cơ sở hình thành Văn Lang - Âu Lạc nằm ở điều kiện tự nhiên, văn hóa Phùng Nguyên - Đông Sơn, sự tan rã xã hội nguyên thủy và nhu cầu liên kết cộng đồng; không phải do ảnh hưởng Ấn Độ, Trung Hoa.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q29",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 29",
+    "order": 84,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nền văn minh Phù Nam được hình thành trên cơ sở",
+    "options": [
+      {
+        "id": "a",
+        "text": "điều kiện tự nhiên không thuận lợi cho phát triển nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "chịu ảnh hưởng mạnh mẽ của nền văn minh Ấn Độ."
+      },
+      {
+        "id": "c",
+        "text": "hình thành dựa trên sự phát triển của nền văn hóa Sa Huỳnh."
+      },
+      {
+        "id": "d",
+        "text": "tiếp thu hoàn toàn những đặc trưng của văn minh Ấn Độ."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Trong các lựa chọn, ảnh hưởng mạnh mẽ của văn minh Ấn Độ là yếu tố phù hợp với quá trình hình thành và phát triển Phù Nam. Tài liệu đồng thời nêu nền tảng bản địa tiền Óc Eo.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "REVIEW",
+    "verificationNote": "Đáp án B chọn theo ý ảnh hưởng văn minh Ấn Độ; cần lưu ý nền tảng bản địa Óc Eo cũng là cơ sở quan trọng.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q30",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 30",
+    "order": 85,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào dưới đây không phản ánh đúng đời sống tinh thần của người Việt cổ trong xã hội Văn Lang - Âu Lạc?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hoạt động kinh tế chính là nông nghiệp lúa nước."
+      },
+      {
+        "id": "b",
+        "text": "Tín ngưỡng phồn thực, thờ cúng ông bà tổ tiên."
+      },
+      {
+        "id": "c",
+        "text": "Tục xăm mình, ăn trầu, nhuộm răng đen."
+      },
+      {
+        "id": "d",
+        "text": "Âm nhạc phát triển cả về nhạc cụ lẫn loại hình biểu diễn."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Nông nghiệp lúa nước là hoạt động kinh tế, không phải đời sống tinh thần. Các tín ngưỡng, phong tục và âm nhạc mới thuộc đời sống tinh thần.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q31",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 31",
+    "order": 86,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào dưới đây không phải là thành tựu tiêu biểu của nền văn minh Chăm-pa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xây dựng bộ máy nhà nước quân chủ chuyên chế."
+      },
+      {
+        "id": "b",
+        "text": "Chịu ảnh hưởng của nền văn minh Ấn Độ."
+      },
+      {
+        "id": "c",
+        "text": "Có đời sống vật chất và tinh thần phong phú."
+      },
+      {
+        "id": "d",
+        "text": "Có nền kinh tế nông nghiệp, thương nghiệp phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Tài liệu mô tả bộ máy Chăm-pa có vua, quan đại thần và cấp địa phương, nhưng không xác định “quân chủ chuyên chế” như một thành tựu tiêu biểu; các ý còn lại phù hợp với nội dung bài.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q32",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 32",
+    "order": 87,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Biểu hiện nào sau đây chứng tỏ quốc gia Phù Nam có thương nghiệp phát triển?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có vị trí địa lý thuận lợi cho phát triển thương nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Là quốc gia cổ phát triển hùng mạnh ở Đông Nam Á."
+      },
+      {
+        "id": "c",
+        "text": "Chi phối nền thương mại hàng hải ở khu vực Đông Nam Á."
+      },
+      {
+        "id": "d",
+        "text": "Sự phát triển của nông nghiệp và sản phẩm phụ nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Cảng Óc Eo trở thành trung tâm thương mại, có thương nhân nhiều nước ghé buôn bán. Đây là dấu hiệu rõ nhất về vai trò thương mại nổi bật của Phù Nam trong các phương án.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q33",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 33",
+    "order": 88,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là cơ sở hình thành của văn minh Chăm-pa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chịu ảnh hưởng từ nền văn minh Ấn Độ."
+      },
+      {
+        "id": "b",
+        "text": "Hình thành trên cơ sở của nền văn hóa Sa Huỳnh."
+      },
+      {
+        "id": "c",
+        "text": "Lưu giữ và phát huy nền văn hóa bản địa."
+      },
+      {
+        "id": "d",
+        "text": "Chịu ảnh hưởng của nền văn hóa Trung Hoa."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Nền tảng Chăm-pa là văn hóa Sa Huỳnh và văn hóa bản địa, có tiếp nhận ảnh hưởng Ấn Độ; ảnh hưởng Trung Hoa không phải cơ sở hình thành được nêu ở đây.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p3-q34",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p3",
+    "lessonTitle": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceNumber": "Câu 34",
+    "order": 89,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm của vương quốc Phù Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Là quốc gia phát triển trên cơ sở văn hóa Sa Huỳnh."
+      },
+      {
+        "id": "b",
+        "text": "Là quốc gia có kinh tế thương nghiệp phát triển."
+      },
+      {
+        "id": "c",
+        "text": "Có nền kinh tế phát triển nhất khu vực Đông Nam Á."
+      },
+      {
+        "id": "d",
+        "text": "Là quốc gia hình thành sớm nhất trên lãnh thổ Việt Nam."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Phù Nam là vương quốc có hoạt động thương nghiệp phát triển, gắn với trung tâm giao thương Óc Eo.",
+    "memoryNote": "Bài 9 · Ba nền văn minh cổ trên đất Việt Nam",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q01",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 1",
+    "order": 90,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Dưới triều đại nhà Lê (thế kỉ XV), bộ luật thành văn nào sau đây được ban hành?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hình luật."
+      },
+      {
+        "id": "b",
+        "text": "Hình thư."
+      },
+      {
+        "id": "c",
+        "text": "Quốc triều hình luật."
+      },
+      {
+        "id": "d",
+        "text": "Hoàng Việt luật lệ."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Dưới triều Lê sơ thế kỉ XV, Quốc triều hình luật (còn gọi là luật Hồng Đức) được ban hành.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q02",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 2",
+    "order": 91,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Triều đại nào mở đầu cho thời đại phong kiến độc lập của dân tộc ta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Triều Tiền Lý."
+      },
+      {
+        "id": "b",
+        "text": "Triều Ngô."
+      },
+      {
+        "id": "c",
+        "text": "Triều Lê."
+      },
+      {
+        "id": "d",
+        "text": "Triều Nguyễn."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Triều Ngô mở đầu thời kì phong kiến độc lập sau chiến thắng Bạch Đằng năm 938 và việc Ngô Quyền xây dựng chính quyền độc lập.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q03",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 3",
+    "order": 92,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Các nhà nước phong kiến Việt Nam được xây dựng theo thể chế",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quân chủ lập hiến."
+      },
+      {
+        "id": "b",
+        "text": "Chiếm hữu nô lệ."
+      },
+      {
+        "id": "c",
+        "text": "Dân chủ chủ nô."
+      },
+      {
+        "id": "d",
+        "text": "Quân chủ chuyên chế."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Các nhà nước phong kiến Việt Nam tổ chức theo thể chế quân chủ chuyên chế, quyền lực tập trung vào nhà vua.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q04",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 4",
+    "order": 93,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Bộ máy nhà nước chuyên chế trung ương tập quyền của Đại Việt được hoàn chỉnh dưới triều đại nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thời Lý."
+      },
+      {
+        "id": "b",
+        "text": "Thời Trần."
+      },
+      {
+        "id": "c",
+        "text": "Thời Lê sơ."
+      },
+      {
+        "id": "d",
+        "text": "Thời Hồ."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Bộ máy nhà nước trung ương tập quyền được hoàn chỉnh dưới thời Lê sơ, đặc biệt qua cải cách của vua Lê Thánh Tông.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q05",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 5",
+    "order": 94,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Việc nhà Lý cho xây dựng đàn Xã Tắc ở Thăng Long mang ý nghĩa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhà nước coi trọng sản xuất nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Nhà nước coi trọng bảo vệ độc lập dân tộc."
+      },
+      {
+        "id": "c",
+        "text": "Cổ vũ tinh thần chiến đấu của quân dân ta."
+      },
+      {
+        "id": "d",
+        "text": "Khuyến khích nhân dân phát triển thương nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Đàn Xã Tắc là nơi thực hiện nghi lễ cầu cho mùa màng và đất đai, thể hiện sự coi trọng nông nghiệp của nhà nước.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q06",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 6",
+    "order": 95,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Các xưởng thủ công của nhà nước dưới các triều đại phong kiến Việt Nam còn được gọi là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cục bách tác."
+      },
+      {
+        "id": "b",
+        "text": "Quốc sử quán."
+      },
+      {
+        "id": "c",
+        "text": "Quốc tử giám."
+      },
+      {
+        "id": "d",
+        "text": "Hàn lâm viện."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Các xưởng thủ công do nhà nước quản lí được gọi là Cục Bách tác (quan xưởng), chuyên chế tạo sản phẩm phục vụ triều đình.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q07",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 7",
+    "order": 96,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Trung tâm chính trị - văn hóa và đô thị lớn nhất Đại Việt trong các thế kỷ X-XV là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phố Hiến."
+      },
+      {
+        "id": "b",
+        "text": "Thanh Hà."
+      },
+      {
+        "id": "c",
+        "text": "Thăng Long."
+      },
+      {
+        "id": "d",
+        "text": "Hội An."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Thăng Long là trung tâm chính trị, văn hóa và đô thị lớn nhất của Đại Việt trong các thế kỉ X-XV.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q08",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 8",
+    "order": 97,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Năm 1149, để đẩy mạnh phát triển ngoại thương nhà Lý đã có chủ trương gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phát triển Thăng Long với 36 phố phường."
+      },
+      {
+        "id": "b",
+        "text": "Xây dựng cảng Vân Đồn (Quảng Ninh)"
+      },
+      {
+        "id": "c",
+        "text": "Cho phát triển các chợ làng, chợ huyện."
+      },
+      {
+        "id": "d",
+        "text": "Xây dựng một số địa điểm trao đổi hàng hóa ở biên giới."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Năm 1149, nhà Lý cho lập cảng Vân Đồn ở Quảng Ninh nhằm thúc đẩy giao lưu và ngoại thương.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "REVIEW",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên. (Đã dọn rác OCR 'Bài .' cuối phương án B.)",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q09",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 9",
+    "order": 98,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "“Tam giáo đồng nguyên” là sự hòa hợp của của các tôn giáo nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phật giáo - Đạo giáo - Nho giáo."
+      },
+      {
+        "id": "b",
+        "text": "Phật giáo - Nho giáo - Thiên Chúa giáo."
+      },
+      {
+        "id": "c",
+        "text": "Phật giáo - Đạo giáo - Tín ngưỡng dân gian."
+      },
+      {
+        "id": "d",
+        "text": "Nho giáo - Phật giáo - Ấn Độ giáo."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "“Tam giáo đồng nguyên” là sự cùng tồn tại, hòa hợp của Phật giáo, Đạo giáo và Nho giáo.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q10",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 10",
+    "order": 99,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hai loại hình văn học chính của Đại Việt dưới các triều đại phong kiến gồm",
+    "options": [
+      {
+        "id": "a",
+        "text": "văn học nhà nước và văn học dân gian."
+      },
+      {
+        "id": "b",
+        "text": "văn học viết và văn học truyền miệng."
+      },
+      {
+        "id": "c",
+        "text": "văn học nhà nước và văn học tự do."
+      },
+      {
+        "id": "d",
+        "text": "văn học dân gian và văn học viết."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Hai loại hình chính là văn học dân gian và văn học viết; văn học viết chủ yếu sử dụng chữ Hán và chữ Nôm.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q11",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 11",
+    "order": 100,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Chữ Nôm trở thành chữ viết chính thống dưới triều đại phong kiến nào của nước ta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhà Lý."
+      },
+      {
+        "id": "b",
+        "text": "Nhà Trần."
+      },
+      {
+        "id": "c",
+        "text": "Lê sơ."
+      },
+      {
+        "id": "d",
+        "text": "Tây Sơn."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Dưới triều Tây Sơn, đặc biệt thời Quang Trung, chữ Nôm được đề cao và sử dụng trong giáo dục, hành chính, hướng tới vị thế chữ viết chính thống.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q12",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 12",
+    "order": 101,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Việc cho dựng bia đá ở Văn Miếu Quốc Tử giám thể hiện chính sách nào sau đây của các triều đại phong kiến Việt Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhà nước coi trọng giáo dục, khoa cử."
+      },
+      {
+        "id": "b",
+        "text": "Ghi danh những anh hùng có công với nước."
+      },
+      {
+        "id": "c",
+        "text": "Ghi lại tiến trình phát triển của lịch sử dân tộc."
+      },
+      {
+        "id": "d",
+        "text": "Đề cao vai trò của sản xuất nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Bia tiến sĩ ghi danh người đỗ đạt, thể hiện sự coi trọng giáo dục, khoa cử và chính sách khuyến khích nhân tài.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q13",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 13",
+    "order": 102,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là cơ sở hình thành nền văn minh Đại Việt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có cội nguồn từ các nền văn minh cổ xưa trên đất nước Việt Nam."
+      },
+      {
+        "id": "b",
+        "text": "Tiếp thu chọn lọc từ thành tựu của các nền văn minh bên ngoài."
+      },
+      {
+        "id": "c",
+        "text": "Nho giáo là tư tưởng chính thống trong suốt các triều đại phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Trải qua quá trình đấu tranh, củng cố độc lập dân tộc của quân và dân ta."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Nho giáo không phải cơ sở hình thành xuyên suốt của văn minh Đại Việt; cơ sở là cội nguồn văn minh bản địa, độc lập dân tộc và tiếp thu chọn lọc văn minh bên ngoài.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q14",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 14",
+    "order": 103,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là chính sách của nhà nước phong kiến Đại Việt trong khuyến khích nông nghiệp phát triển?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tách thủ công nghiệp thành một ngành độc lập."
+      },
+      {
+        "id": "b",
+        "text": "Khuyến khích khai hoang, mở rộng diện tích đất canh tác."
+      },
+      {
+        "id": "c",
+        "text": "Tổ chức nghi lễ cày ruộng tịch điền khuyến khích sản xuất."
+      },
+      {
+        "id": "d",
+        "text": "Nhà nước quan tâm trị thủy, bảo vệ sức kéo nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Tách thủ công nghiệp thành ngành độc lập không phải chính sách khuyến khích nông nghiệp. Các phương án còn lại như khai hoang, tịch điền và trị thủy đều hỗ trợ sản xuất nông nghiệp.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q15",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 15",
+    "order": 104,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào dưới đây phản ánh đúng vai trò của “Quan xưởng” trong thủ công nghiệp nhà nước?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tạo ra sản phẩm chất lượng cao để trao đổi buôn bán trong và ngoài nước."
+      },
+      {
+        "id": "b",
+        "text": "Huy động lực lượng thợ thủ công tay nghề cao phục vụ chế tác, buôn bán."
+      },
+      {
+        "id": "c",
+        "text": "Tạo ra sản phẩm chất lượng cao phục vụ nhu cầu của triều đình phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Tạo ra các hình mẫu hỗ trợ thủ công nghiệp cả nước phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Quan xưởng sản xuất sản phẩm chất lượng cao phục vụ nhu cầu của triều đình như tiền, vũ khí, trang phục và đồ dùng của nhà nước.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-e16",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 16 (Tự luận)",
+    "order": 105,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Khái niệm văn minh Đại Việt ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Văn minh Đại Việt là toàn bộ những sáng tạo về vật chất và tinh thần đạt trình độ cao của cư dân Đại Việt trong kỉ nguyên độc lập, tự chủ, kéo dài từ thế kỉ X đến thế kỉ XIX. Văn minh này kế thừa các nền văn minh cổ trên đất nước ta, phát triển trong quá trình xây dựng và bảo vệ độc lập, đồng thời tiếp thu có chọn lọc thành tựu từ bên ngoài.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-e17",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 17 (Tự luận)",
+    "order": 106,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Văn minh Đại Việt bắt đầu từ khi nào ? Triều đại nào đã mở đầu thời kỳ độc lập tự chủ của người Việt ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Văn minh Đại Việt hình thành và phát triển trong kỉ nguyên độc lập, từ thế kỉ X đến thế kỉ XIX. Triều Ngô mở đầu thời kì phong kiến độc lập, tự chủ sau chiến thắng Bạch Đằng năm 938 và việc xây dựng chính quyền độc lập. Sau đó, các triều Đinh, Tiền Lê, Lý, Trần và những triều đại tiếp theo tiếp tục xây dựng, phát triển nền văn minh.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-e18",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 18 (Tự luận)",
+    "order": 107,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "“Tam giáo đồng nguyên “ trong nền văn minh Đại Việt đó là những tôn giáo nào ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "“Tam giáo đồng nguyên” là sự hòa hợp và cùng tồn tại của ba tôn giáo, tư tưởng lớn: Phật giáo, Đạo giáo và Nho giáo. Trong nhiều giai đoạn, ba hệ tư tưởng này cùng có ảnh hưởng đến đời sống xã hội và việc xây dựng, quản lí đất nước Đại Việt.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-e19",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 19 (Tự luận)",
+    "order": 108,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Tiến trình phát triên của văn minh Đại Việt đã trải qua các triều đại nào ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Theo trình tự lịch sử, văn minh Đại Việt phát triển qua các giai đoạn: Ngô - Đinh - Tiền Lê; Lý - Trần - Hồ; Lê sơ; Mạc - Lê Trung Hưng; Tây Sơn - Nguyễn (trước năm 1858). Mỗi giai đoạn có đặc điểm riêng: thời đầu xây dựng nền độc lập; thời Lý - Trần phát triển rực rỡ; thời Lê sơ hoàn thiện nhà nước và giáo dục; thời Mạc - Lê Trung Hưng có phát triển công - thương nghiệp và giao thương; thời Tây Sơn - Nguyễn tiếp tục thống nhất, củng cố đất nước. Lưu ý: trong phần tóm tắt của tài liệu, thứ tự hai gạch đầu dòng “Mạc - Lê Trung Hưng” và “Lê sơ” có vẻ bị đảo; câu trả lời trên sắp xếp theo trình tự triều đại thực tế.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-e20",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 20 (Tự luận)",
+    "order": 109,
+    "category": "Tự luận / Trả lời ngắn",
+    "type": "short",
+    "stem": "Kể tên những bộ luật dưới nền văn minh Đại Việt ?",
+    "options": [],
+    "correctOptionIds": [],
+    "sampleAnswer": "Bốn bộ luật tiêu biểu được tài liệu nêu gồm: Hình thư dưới triều Lý; Hình luật dưới triều Trần; Quốc triều hình luật (luật Hồng Đức) dưới triều Lê sơ; Hoàng triều luật lệ (luật Gia Long) dưới triều Nguyễn. Các bộ luật thể hiện quá trình xây dựng và hoàn thiện nhà nước pháp quyền quân chủ Đại Việt.",
+    "explanation": "Gợi ý trả lời đủ ý theo tài liệu học tập HIS201.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Câu trả lời mẫu tự luận theo nội dung tài liệu nguồn; hãy tự diễn đạt lại bằng lời của mình.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q21",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 21",
+    "order": 110,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Trung tâm chính trị - văn hóa và đô thị lớn nhất Đại Việt trong các thế kỷ X-XV là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phố Hiến."
+      },
+      {
+        "id": "b",
+        "text": "Thanh Hà."
+      },
+      {
+        "id": "c",
+        "text": "Thăng Long."
+      },
+      {
+        "id": "d",
+        "text": "Hội An."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Thăng Long là trung tâm chính trị, văn hóa và đô thị lớn nhất Đại Việt trong các thế kỉ X-XV.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q22",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 22",
+    "order": 111,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Năm 1149, để đẩy mạnh phát triển ngoại thương nhà Lý đã có chủ trương gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phát triển Thăng Long với 36 phố phường."
+      },
+      {
+        "id": "b",
+        "text": "Xây dựng cảng Vân Đồn (Quảng Ninh)."
+      },
+      {
+        "id": "c",
+        "text": "Cho phát triển các chợ làng, chợ huyện."
+      },
+      {
+        "id": "d",
+        "text": "Xây dựng một số địa điểm trao đổi hàng hóa ở biên giới."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Việc lập cảng Vân Đồn năm 1149 tạo đầu mối giao thương đường biển, thúc đẩy ngoại thương thời Lý.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q23",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 23",
+    "order": 112,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "“Tam giáo đồng nguyên” là sự hòa hợp của của các tôn giáo nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phật giáo - Đạo giáo - Nho giáo."
+      },
+      {
+        "id": "b",
+        "text": "Phật giáo - Nho giáo - Thiên Chúa giáo."
+      },
+      {
+        "id": "c",
+        "text": "Phật giáo - Đạo giáo - Tín ngưỡng dân gian."
+      },
+      {
+        "id": "d",
+        "text": "Nho giáo - Phật giáo - Ấn Độ giáo."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Tam giáo gồm Phật giáo, Đạo giáo và Nho giáo.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q24",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 24",
+    "order": 113,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Hai loại hình văn học chính của Đại Việt dưới các triều đại phong kiến gồm",
+    "options": [
+      {
+        "id": "a",
+        "text": "văn học nhà nước và văn học dân gian."
+      },
+      {
+        "id": "b",
+        "text": "văn học viết và văn học truyền miệng."
+      },
+      {
+        "id": "c",
+        "text": "văn học nhà nước và văn học tự do."
+      },
+      {
+        "id": "d",
+        "text": "văn học dân gian và văn học viết."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Văn học Đại Việt gồm văn học dân gian và văn học viết, phát triển qua nhiều thể loại và phản ánh đời sống, tư tưởng dân tộc.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q25",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 25",
+    "order": 114,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Chữ Nôm trở thành chữ viết chính thống dưới triều đại phong kiến nào của nước ta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhà Lý."
+      },
+      {
+        "id": "b",
+        "text": "Nhà Trần."
+      },
+      {
+        "id": "c",
+        "text": "Lê sơ."
+      },
+      {
+        "id": "d",
+        "text": "Tây Sơn."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Chữ Nôm được đề cao và sử dụng như chữ viết chính thống trong một số lĩnh vực dưới triều Tây Sơn.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q26",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 26",
+    "order": 115,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Việc cho dựng bia đá ở Văn Miếu Quốc Tử giám thể hiện chính sách nào sau đây của các triều đại phong kiến Việt Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nhà nước coi trọng giáo dục, khoa cử."
+      },
+      {
+        "id": "b",
+        "text": "Ghi danh những anh hùng có công với nước."
+      },
+      {
+        "id": "c",
+        "text": "Ghi lại tiến trình phát triển của lịch sử dân tộc."
+      },
+      {
+        "id": "d",
+        "text": "Đề cao vai trò của sản xuất nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Việc dựng bia tiến sĩ nhằm ghi danh người đỗ đạt, khuyến khích học tập và thể hiện chính sách coi trọng giáo dục, khoa cử.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q27",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 27",
+    "order": 116,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là cơ sở hình thành nền văn minh Đại Việt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có cội nguồn từ các nền văn minh cổ xưa trên đất nước Việt Nam."
+      },
+      {
+        "id": "b",
+        "text": "Tiếp thu chọn lọc từ thành tựu của các nền văn minh bên ngoài."
+      },
+      {
+        "id": "c",
+        "text": "Nho giáo là tư tưởng chính thống trong suốt các triều đại phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Trải qua quá trình đấu tranh, củng cố độc lập dân tộc của quân và dân ta."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Nho giáo không phải cơ sở duy nhất hay xuyên suốt để hình thành văn minh Đại Việt; nền văn minh này dựa trên cội nguồn bản địa, quá trình đấu tranh giữ độc lập và tiếp thu chọn lọc bên ngoài.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q28",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 28",
+    "order": 117,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phải là chính sách của nhà nước phong kiến Đại Việt trong khuyến khích nông nghiệp phát triển?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tách thủ công nghiệp thành một ngành độc lập."
+      },
+      {
+        "id": "b",
+        "text": "Khuyến khích khai hoang, mở rộng diện tích đất canh tác."
+      },
+      {
+        "id": "c",
+        "text": "Tổ chức nghi lễ cày ruộng tịch điền khuyến khích sản xuất."
+      },
+      {
+        "id": "d",
+        "text": "Nhà nước quan tâm trị thủy, bảo vệ sức kéo nông nghiệp."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Tách thủ công nghiệp thành ngành độc lập không phải là biện pháp trực tiếp khuyến khích nông nghiệp; khai hoang, tịch điền và trị thủy mới hỗ trợ nông nghiệp.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q29",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 29",
+    "order": 118,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào dưới đây phản ánh đúng vai trò của “Quan xưởng” trong thủ công nghiệp nhà nước?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tạo ra sản phẩm chất lượng cao để trao đổi buôn bán trong và ngoài nước."
+      },
+      {
+        "id": "b",
+        "text": "Huy động lực lượng thợ thủ công tay nghề cao phục vụ chế tác, buôn bán."
+      },
+      {
+        "id": "c",
+        "text": "Tạo ra sản phẩm chất lượng cao phục vụ nhu cầu của triều đình phong kiến."
+      },
+      {
+        "id": "d",
+        "text": "Tạo ra các hình mẫu hỗ trợ thủ công nghiệp cả nước phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Quan xưởng là xưởng thủ công của nhà nước, chủ yếu làm ra sản phẩm phục vụ nhu cầu của triều đình.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q30",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 30",
+    "order": 119,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Đặc điểm của văn học Việt Nam trong nửa đầu thế kỷ XIX là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Văn học chữ Hán phát triển hơn văn học chữ Nôm."
+      },
+      {
+        "id": "b",
+        "text": "Văn học chữ Nôm phát triển lấn át văn học chữ Hán."
+      },
+      {
+        "id": "c",
+        "text": "Văn học chữ Hán và chữ Nôm suy tàn."
+      },
+      {
+        "id": "d",
+        "text": "Phát triển văn học viết bằng chữ Quốc Ngữ."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Trong nửa đầu thế kỉ XIX, văn học chữ Nôm phát triển mạnh và đạt nhiều thành tựu nổi bật. Lưu ý: từ “lấn át” trong phương án là cách diễn đạt khá mạnh; văn học chữ Hán vẫn tiếp tục tồn tại.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "REVIEW",
+    "verificationNote": "Lưu ý cụm 'lấn át' trong phương án B mang sắc thái khá mạnh; văn học chữ Hán vẫn tiếp tục tồn tại.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q31",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 31",
+    "order": 120,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Dưới triều đại phong kiến nhà Lê ( thể kỉ XV), nhà nước cho dựng Bia ghi danh tiến sĩ không mang ý nghĩa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Khuyến khích nhân tài."
+      },
+      {
+        "id": "b",
+        "text": "Vinh danh hiền tài."
+      },
+      {
+        "id": "c",
+        "text": "Đề cao vai trò của nhà vua."
+      },
+      {
+        "id": "d",
+        "text": "Răn đe hiền tài."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Bia tiến sĩ có ý nghĩa tôn vinh người tài, khuyến khích học tập và nêu gương; “răn đe hiền tài” không phải mục đích của việc dựng bia.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q32-1",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 32 (lần 1)",
+    "order": 121,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Văn học chữ Nôm ra đời có ý nghĩa nào sau đây?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thể hiện sự phát triển của văn minh Đại Việt thời Lý-Trần."
+      },
+      {
+        "id": "b",
+        "text": "Vai trò của việc tiếp thu văn hóa Ấn Độ vào Đại Việt."
+      },
+      {
+        "id": "c",
+        "text": "Thể hiện sự sáng tạo, tiếp biến văn hóa của người Việt."
+      },
+      {
+        "id": "d",
+        "text": "Ảnh hưởng của việc truyền bá Công giáo vào Việt Nam."
+      }
+    ],
+    "correctOptionIds": [
+      "c"
+    ],
+    "explanation": "Sự ra đời chữ Nôm thể hiện khả năng sáng tạo và tiếp biến văn hóa của người Việt, dựa trên chữ Hán nhưng tạo nên hệ chữ viết riêng.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "REVIEW",
+    "verificationNote": "Bản gốc trùng số thứ tự 'Câu 32' ở Phần IV (lần 1: chữ Nôm; lần 2: nông nghiệp). Đã tách bằng ID ổn định.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q32-2",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 32 (lần 2)",
+    "order": 122,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào dưới đây không phải là thành tựu của nông nghiệp Việt Nam thời phong kiến?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cải thiện kỹ thuật thâm canh lúa nước."
+      },
+      {
+        "id": "b",
+        "text": "Mở rộng diện tích canh tác bằng nhiều biện pháp."
+      },
+      {
+        "id": "c",
+        "text": "Du nhập và cải tạo các giống cây từ bên ngoài."
+      },
+      {
+        "id": "d",
+        "text": "Sản phẩm nông nghiệp nâng lên hàng đầu khu vực."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Các phương án A, B, C đều là những hướng phát triển/ thành tựu nông nghiệp được nêu; “sản phẩm nông nghiệp nâng lên hàng đầu khu vực” không được tài liệu xác nhận như một thành tựu.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "REVIEW",
+    "verificationNote": "Bản gốc trùng số thứ tự 'Câu 32' ở Phần IV (lần 2 trong bản gốc). Đã tách riêng bằng ID ổn định, không xóa hoặc gộp câu.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q33",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 33",
+    "order": 123,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây là một trong những cơ sở của việc hình thành nền văn minh Đại Viêt là",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có cội nguồn từ các nền văn minh lâu đời tồn tại trên đất nước Việt Nam."
+      },
+      {
+        "id": "b",
+        "text": "Hình thành từ việc lưu truyền các kinh nghiệm sản xuất nông nghiệp."
+      },
+      {
+        "id": "c",
+        "text": "Có nguồn gốc từ việc tiếp thu hoàn toàn văn minh bên ngoài."
+      },
+      {
+        "id": "d",
+        "text": "Chịu ảnh hưởng sâu sắc từ nền văn hóa Trung Hoa qua ngàn năm Bắc thuộc."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Cội nguồn của văn minh Đại Việt là các nền văn minh cổ đã hình thành trên đất nước Việt Nam, cùng với quá trình củng cố nền độc lập và tiếp thu có chọn lọc văn minh bên ngoài.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q34",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 34",
+    "order": 124,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhận xét nào sau đây là không đúng khi nói về tổ chức bộ máy nhà nước phong kiến thời Đinh-Tiền lê?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tổ chức theo mô hình quân chủ chuyên chế trung ương tập quyền."
+      },
+      {
+        "id": "b",
+        "text": "Bộ máy nhà nước được hoàn thiện, chặt chẽ, tính chuyên chế cao."
+      },
+      {
+        "id": "c",
+        "text": "Đặt cơ sở cho sự hoàn chỉnh bộ máy nhà nước ở giai đoạn sau."
+      },
+      {
+        "id": "d",
+        "text": "Tổ chức còn đơn giản nhưng đã thể hiện ý thức độc lập, tự chủ."
+      }
+    ],
+    "correctOptionIds": [
+      "b"
+    ],
+    "explanation": "Thời Đinh - Tiền Lê, bộ máy nhà nước còn đơn giản nhưng đã thể hiện ý thức độc lập, tự chủ và đặt nền tảng cho sự hoàn chỉnh về sau; vì vậy không thể nói đã hoàn thiện, chặt chẽ và có tính chuyên chế cao.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q35",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 35",
+    "order": 125,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nội dung nào sau đây không phản ánh đúng ý nghĩa sự ra đời các làng nghề thủ công truyền thống ở Đại Việt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nâng cao năng lực cạnh tranh với các xưởng thủ công của nhà nước."
+      },
+      {
+        "id": "b",
+        "text": "Sản xuất được chuyên môn hóa, sản phẩm có chất lượng cao hơn."
+      },
+      {
+        "id": "c",
+        "text": "Sản phẩm mang nét độc đáo, gây dựng thành thương hiệu nổi tiếng."
+      },
+      {
+        "id": "d",
+        "text": "Góp phần quan trọng thúc đẩy thương nghiệp phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "a"
+    ],
+    "explanation": "Ý nghĩa của làng nghề chủ yếu là chuyên môn hóa sản xuất, tạo sản phẩm độc đáo và thúc đẩy thương nghiệp. “Nâng cao năng lực cạnh tranh với xưởng nhà nước” không phải ý nghĩa được tài liệu nhấn mạnh.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  },
+  {
+    "id": "his201-p4-q36",
+    "courseId": "his201",
+    "chapterId": "his201-ch2",
+    "lessonId": "his201-p4",
+    "lessonTitle": "Bài 10 · Văn minh Đại Việt",
+    "sourceNumber": "Câu 36",
+    "order": 126,
+    "category": "Trắc nghiệm",
+    "type": "single",
+    "stem": "Nhận xét nào sau đây là đúng khi nói về hạn chế của văn minh Đại Việt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xuất phát từ nghề nông lúa nước nên chỉ chú trọng phát triển nông nghiệp."
+      },
+      {
+        "id": "b",
+        "text": "Không khuyến khích thủ công nghiệp và thương nghiệp phát triển."
+      },
+      {
+        "id": "c",
+        "text": "Chỉ đề cao vị thế của Nho giáo nhằm giữ vững kỷ cương, ổn định xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Việc phát minh khoa học-kỹ thuật không được chú trọng phát triển."
+      }
+    ],
+    "correctOptionIds": [
+      "d"
+    ],
+    "explanation": "Tài liệu ghi nhận nhiều thành tựu khoa học - kĩ thuật nhưng mức độ chú trọng phát minh và phát triển khoa học - kĩ thuật còn hạn chế; đây là phương án phù hợp nhất trong các lựa chọn.",
+    "memoryNote": "Bài 10 · Văn minh Đại Việt",
+    "sourceFile": "03_HIS201_DAP_AN_GIAI_THICH_116_CAU_VA_TU_LUAN.pdf",
+    "verificationStatus": "PROBABLE",
+    "verificationNote": "Đáp án suy luận tham khảo từ nội dung bài học; chưa có bảng đáp án chính thức của giảng viên.",
+    "published": true
+  }
+]
